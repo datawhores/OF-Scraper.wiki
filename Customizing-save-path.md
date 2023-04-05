@@ -30,6 +30,7 @@ Final path will be savepath/ dir_path/file_format
 ```
 Each file will be saved to 
 ```/root/Data/ofscraper/{model_name}/{responsetype}/{mediatype}/{filename}.{ext}```
+
 where the {} values will be replaced with the placeholders described below
 
 
