@@ -49,9 +49,12 @@ open issue if you need help
 ```
 
 ## date (optional)
-formatting for date string
+formatting is based on arrow formatting
+
 see https://arrow.readthedocs.io/en/latest/guide.html#supported-tokens
-for full format support
+
+brackets are typically not used
+open issue in repo if you need help
 
 
 
