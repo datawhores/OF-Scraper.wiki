@@ -46,6 +46,7 @@ open issue if you need help
 {responsetype}=Posts,Messages,Paid,etc
 {mediatype}=Images,Audios,Videos
 {value}=free,paid
+{model_id}= unique id number for model
 ```
 
 ## date (optional)
