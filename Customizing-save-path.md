@@ -17,7 +17,8 @@ where username is your login name
 # Editing Save path
 Final path will be savepath/ dir_path/file_format
 
-`  "config": {
+```  
+"config": {
         "main_profile": "main_profile",
         "save_location": "/root/Data/ofscraper",
         "file_size_limit": "",
@@ -25,7 +26,8 @@ Final path will be savepath/ dir_path/file_format
         "file_format": "{filename}.{ext}",
         "textLength": 0
     }
-}`
+}
+```
 Each file will be saved to /root/Data/ofscraper/{model_name}/{responsetype}/{mediatype}/{filename}.{ext_
 where the {} values will be replaced with the placeholders described belowu
 
@@ -36,13 +38,13 @@ This is the root of all saved files
 
 #dir_path
 relative path within save_path to save files
-`
+```
 {date}=date string
 open issue if you need help
 {responsetype}=Posts,Messages,Paid,etc
 {mediatype}=Images,Audios,Videos
 {value}=free,paid
-`
+```
 
 # date (optional)
 formatting for date string
