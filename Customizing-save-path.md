@@ -35,10 +35,10 @@ where the {} values will be replaced with the placeholders described below
 
 
 
-#save_path
+## save_path
 This is the root of all saved files
 
-#dir_path
+## dir_path
 relative path within save_path to save files
 ```
 {date}=date string
@@ -48,7 +48,7 @@ open issue if you need help
 {value}=free,paid
 ```
 
-# date (optional)
+## date (optional)
 formatting for date string
 see https://arrow.readthedocs.io/en/latest/guide.html#supported-tokens
 for full format support
