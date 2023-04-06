@@ -43,12 +43,19 @@ relative path within save_path to save files
 ```
 {date}=The post's creation date, see date section for formatting
 open issue if you need help
+
 {responsetype}=Posts,Messages,Paid,etc
+
 {mediatype}=Images,Audios,Videos
+
 {value}=Value of the content. Paid or Free.
+
 {model_id}= unique id number for model
+
 {first_letter}= first letter of model's username
+
 {site_name} = Onlyfans
+
 {model_username} = The model's username
 ```
 
