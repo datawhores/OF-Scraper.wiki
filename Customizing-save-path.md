@@ -41,14 +41,15 @@ This is the root of all saved files
 ## dir_path
 relative path within save_path to save files
 ```
-{date}=date string, see date section for formatting
+{date}=The post's creation date, see date section for formatting
 open issue if you need help
 {responsetype}=Posts,Messages,Paid,etc
 {mediatype}=Images,Audios,Videos
-{value}=free,paid
+{value}=Value of the content. Paid or Free.
 {model_id}= unique id number for model
-{first_letter}= first letter of model name
+{first_letter}= first letter of model's username
 {site_name} = Onlyfans
+{model_username} = The model's username
 ```
 
 ## Filename
@@ -57,19 +58,17 @@ The filename part of saved file
 ```
 {site_name} = Onlyfans
 
-{first_letter} = First letter of the model you're scraping.
+{first_letter} = first letter of model's username
 
 {post_id} = The posts' ID.
 
 {media_id} = The media's ID.
 
-{profile_username} = Your account's username.
-
 {model_username} = The model's username.
 
-{api_type} = Posts, Messages, etc.
+{responsetype} = Posts,Messages,Paid,etc
 
-{media_type} = Images, Videos, etc.
+{media_type} = Images,Audios,Videos,etc
 
 {filename} = The media's filename.
 
@@ -78,6 +77,8 @@ The filename part of saved file
 {text} = The media's text.
 
 {date} = The post's creation date.
+{model_id}= unique id number for model
+
 
 {ext} = The media's file extension.
 ```
