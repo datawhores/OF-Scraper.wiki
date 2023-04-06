@@ -7,11 +7,11 @@ You can edit the save path of files by editing the config file
 Not a daily windows user, but it should be
 
 ```
-'C:/Users/username/.config/ofscraper/config.json'
+C:/Users/username/.config/ofscraper/config.json
 ```
 ## Linux
 ```
-'/home/username/.config/ofscraper/config.json'
+/home/username/.config/ofscraper/config.json
 ```
 or 
 
