@@ -87,7 +87,9 @@ The filename part of saved file
 
 {value} = Value of the content. Paid or Free.
 
-{text} = The media's text.
+{text} = The media's text. This can be a dangerous option, we will try to limit the length of any filename to general OS limits.
+However this may not work in which cause files will fail to save. It might be a good idea to set the textlength field
+
 
 {date} = The post's creation date.
 {model_id}= unique id number for model
