@@ -16,7 +16,7 @@ C:/Users/username/.config/ofscraper/config.json
 or 
 
 ```
-'/root/.config/ofscaper/config.json'
+/root/.config/ofscaper/config.json
 ```
 where username is your login name
 
