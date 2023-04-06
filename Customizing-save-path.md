@@ -28,14 +28,14 @@ Final path will be savepath/ dir_path/file_format
         "main_profile": "main_profile",
         "save_location": "/root/Data/ofscraper",
         "file_size_limit": "",
-        "dir_format": "{model_name}/{responsetype}/{mediatype}/",
+        "dir_format": "{model_username}/{responsetype}/{mediatype}/",
         "file_format": "{filename}.{ext}",
         "textlength": 0
     }
 }
 ```
 Each file will be saved to 
-```/root/Data/ofscraper/{model_name}/{responsetype}/{mediatype}/{filename}.{ext}```
+```/root/Data/ofscraper/{model_username}/{responsetype}/{mediatype}/{filename}.{ext}```
 
 where the {} values will be replaced with the placeholders described below
 
