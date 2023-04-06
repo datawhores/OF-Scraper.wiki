@@ -35,6 +35,6 @@ You can modify
 
 {model_id}= unique id number for model
 {configpath}= parent dir of config.json
-{profilename} = current profile 
+{profile} = current profile 
 
 ```
