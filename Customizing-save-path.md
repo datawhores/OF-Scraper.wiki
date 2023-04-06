@@ -24,7 +24,7 @@ Final path will be savepath/ dir_path/file_format
         "file_size_limit": "",
         "dir_format": "{model_name}/{responsetype}/{mediatype}/",
         "file_format": "{filename}.{ext}",
-        "textLength": 0
+        "textlength": 0
     }
 }
 ```
@@ -93,7 +93,7 @@ brackets are typically not used
 
 open issue in repo if you need help
 
-## length
+## textlength
 Max length for text field
 
 0 is full string
