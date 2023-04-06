@@ -5,13 +5,19 @@ You can edit the save path of files by editing the config file
 ## Windows
 
 Not a daily windows user, but it should be
+
+```
 'C:/Users/username/.config/ofscraper/config.json'
-
+```
 ## Linux
+```
 '/home/username/.config/ofscraper/config.json'
+```
 or 
-'/root/.config/ofscaper/config.json'
 
+```
+'/root/.config/ofscaper/config.json'
+```
 where username is your login name
 
 # Editing Save path
