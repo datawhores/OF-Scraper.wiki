@@ -1,6 +1,6 @@
 # Setting metadata path
 
-You can change the default metadata path in the .config file
+You can change the default metadata or where the script looks for database files in config.json
 
 # Config File Location
 
@@ -23,6 +23,9 @@ or
 where username is your login name
 
 # Changing metadata location
+Edit the metadata section in the config.json
+
+You can modify 
 ```
 {site_name} = Onlyfans
 
