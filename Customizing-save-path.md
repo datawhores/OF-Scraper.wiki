@@ -54,7 +54,7 @@ open issue if you need help
 
 {first_letter}= first letter of model's username
 
-{site_name} = Onlyfans
+{sitename} = Onlyfans
 
 {model_username} = The model's username
 ```
