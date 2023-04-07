@@ -24,13 +24,16 @@ where username is your login name
 Final path will be savepath/ dir_path/file_format
 
 ```  
-"config": {
+{
+    "config": {
         "main_profile": "main_profile",
-        "save_location": "/root/Data/ofscraper",
+        "save_location": "/root/ofscraper/Data",
         "file_size_limit": "",
-        "dir_format": "{model_username}/{responsetype}/{mediatype}/",
+        "dir_format": "{model_username}/{responsetype}/{mediatype}",
         "file_format": "{filename}.{ext}",
-        "textlength": 0
+        "textlength": "0",
+        "date": "{configpath}/{profile}/.data/{username}_{model_id}",
+        "metadata": "{configpath}/{profile}/.data/{username}_{model_id}"
     }
 }
 ```
