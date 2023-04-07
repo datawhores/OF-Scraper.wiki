@@ -25,7 +25,7 @@ where username is your login name
 # Changing metadata location
 Edit the metadata section in the config.json
 
-You can modify 
+You use these placeholders
 ```
 {site_name} = Onlyfans
 
