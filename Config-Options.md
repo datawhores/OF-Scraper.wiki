@@ -29,14 +29,17 @@ This controls which folder is used
 
 ## save_location
 Controls the root location for all downloads
+
 https://github.com/excludedBittern8/ofscraper/wiki/Customizing-save-path
 
 
 ## dir_format
 Allows for dynamically generating sub folders inside the save_location based on options
+
 https://github.com/excludedBittern8/ofscraper/wiki/Customizing-save-path
 
 
 ## filename
 Allows for dynamically generating a filename 
+
 https://github.com/excludedBittern8/ofscraper/wiki/Customizing-save-path
