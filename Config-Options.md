@@ -66,5 +66,6 @@ https://github.com/excludedBittern8/ofscraper/wiki/Migrating-from-DC-script
 # Config settings for save locations
 
 More details about these settings can be seen here
+
 https://github.com/excludedBittern8/ofscraper/wiki/Customizing-save-path
 
