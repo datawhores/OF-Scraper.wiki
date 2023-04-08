@@ -1,0 +1,84 @@
+# Selecting models
+comma separate list of which model you want to scrape
+
+```
+ ofscraper --username name1,name
+```
+
+## Selecting all users
+
+```
+
+```
+
+# Selecting Posts
+
+comma separate list of what you which posts you want to download content from
+```
+ ofscraper --posts highlights,timeline
+```
+Options
+- hightlights
+- timeline
+- archived
+- stories
+- all
+- messages
+
+# Scraping paid content
+
+```
+ ofscraper --purchased
+```
+
+# Liking/Unliking content
+```
+ ofscraper --action like
+```
+
+```
+ ofscraper --action unlike
+```
+
+## Performing multiple action
+
+These actions can be combined together
+
+- posts
+- purchases
+- likes or unlike
+
+The command here will download all wall posts for selected model, and also like all posts
+```
+ ofscraper --posts all --action like
+```
+
+# Running command in the background
+```
+ ofscraper --daemon 10
+```
+
+The script will run at minimum every 10 minutes
+If it takes longer then 10 minutes to finish then it will start as soon as the last run finishes
+
+# Filtering username list
+
+It is possible to combine these options with the --username options but it is manly intended for those who are using the fuzzy search menu to select models or if you pass the --username ALL to extract all available models
+
+## Restrict by account type
+
+This will restrict the program to only interact with free accounts
+```
+ ofscraper --account-type free
+```
+
+## Restrict by subscription status
+This can be used to scrape for example messages from expired accounts
+
+```
+ofscraper --account-type expired
+```
+
+
+
+
