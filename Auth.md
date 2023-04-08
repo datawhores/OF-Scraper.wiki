@@ -5,6 +5,7 @@ If your able to then I would recommend using the cookie extractor options. It re
 
 ## Cookie Extractor
 Follow the instructions here for how to install in your browser
+
 https://github.com/M-rcus/OnlyFans-Cookie-Helper
 ![image](https://user-images.githubusercontent.com/67020411/230731183-26a43e62-4385-4fd9-aee8-f75a7c2d33cb.png)
 
