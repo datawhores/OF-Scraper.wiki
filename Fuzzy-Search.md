@@ -12,7 +12,7 @@ ctrl- R
 
 For a single model you can hit hit
 ```
-home+right pageDown+right lastly shift+Right
+home+right
 ```
 
 ```
