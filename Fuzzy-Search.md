@@ -29,7 +29,8 @@ Typing 1 here filters out all other non-matching options an only 1 appears
 It doesn't it only effects which models appear in the list for example
 
 ![image](https://user-images.githubusercontent.com/67020411/230736111-3581cc77-bca0-491f-b86c-fdd3bd1d6551.png)
-![image](https://user-images.githubusercontent.com/67020411/230735974-6556d25d-af78-410f-9ef7-1f72f44f1686.png)
+
+![image](https://user-images.githubusercontent.com/67020411/230736159-bdc9f4ec-87d7-48ac-9099-81743b52c785.png)
 
 Even though in the second image my previously selected options no longer appear, they are still selected.
 This can be seen by the (3) in paranthesis
