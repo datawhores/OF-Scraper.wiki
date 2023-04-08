@@ -20,7 +20,7 @@ pageDown+right
 ```
 ```
  shift+Right
-``
+```
 
 # Filtering List
 
