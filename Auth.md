@@ -13,13 +13,13 @@ Select paste from cookie helper all you have to do is copy and paste the output 
 ## Browser Extraction
 
 This is probably the second easiest method.
-Unfortunately not all information can be extracted.
+Unfortunately not all information can be auto extracted.
 
 You will still need to go and find the x-bc header and the User-Agent as shown below
 
 <img src="https://raw.githubusercontent.com/taux1c/onlyfans-scraper/main/media/request_headers.png">
 
-
+For more details you can go to the manual section below, you don't have to worry about extracting any cookie information with this option
 
 
 # Manual
