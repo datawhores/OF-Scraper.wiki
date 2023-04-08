@@ -112,8 +112,7 @@ brackets are typically not used
 open issue in repo if you need help
 
 ## textlength
-Max length for text field
-
+Number of words max to include
 0 is full string
 
 
