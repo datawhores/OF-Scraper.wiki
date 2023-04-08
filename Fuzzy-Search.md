@@ -10,17 +10,23 @@ For all models
 ctrl- R
 ```
 
-For a single model you can hit h
+For a single model you can hit hit
 ```
 home+right pageDown+right lastly shift+Right
 ```
+
+```
+pageDown+right
+```
+```
+ shift+Right
+``
 
 # Filtering List
 
 This is as easy as typing for example
 
-![image](https://user-images.githubusercontent.com/67020411/230735861-4d042b78-7639-462f-afe2-9bc7e5a0bac4.png)
-
+![image](https://user-images.githubusercontent.com/67020411/230736225-1b24a4b3-d56f-4297-88bd-63e2d4815990.png)
 Typing 1 here filters out all other non-matching options an only 1 appears
 ![image](https://user-images.githubusercontent.com/67020411/230736203-c7e433f9-30a9-4c35-8615-8046b3d7d001.png)
 
