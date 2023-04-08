@@ -76,8 +76,31 @@ This will restrict the program to only interact with free accounts
 This can be used to scrape for example messages from expired accounts
 
 ```
-ofscraper --account-type expired
+ofscraper --sub-status expired --posts messages
 ```
+
+## Restrict by renewal status
+You can use this option to scrape only accounts that will expire
+
+```
+ofscraper  --renewal disabled
+```
+
+## Combining filters
+A common filter use might be to only scrape accounts that are set to expire
+
+```
+ofscraper  --account-type paid --sub-status active --renewal expired
+```
+
+Alternatively maybe only free accounts with active subscriptions
+
+```
+ofscraper  --account-type free --sub-status active
+```
+
+
+
 
 
 
