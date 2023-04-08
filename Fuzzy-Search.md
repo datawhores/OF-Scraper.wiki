@@ -47,6 +47,25 @@ This can be seen by the (3) in paranthesis
 
 You need to change the filter to an empty string, or provide one that shows the model you want to remove
 
+Again you can use the previously mention keys to toggle between selected and unselected
+
+For all models
+```
+ctrl- R
+```
+
+For a single model you can hit hit
+```
+home+right
+```
+
+```
+pageDown+right
+```
+```
+ shift+Right
+```
+
 
 
 
