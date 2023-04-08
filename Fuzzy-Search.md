@@ -22,7 +22,7 @@ This is as easy as typing for example
 ![image](https://user-images.githubusercontent.com/67020411/230735861-4d042b78-7639-462f-afe2-9bc7e5a0bac4.png)
 
 Typing 1 here filters out all other non-matching options an only 1 appears
-![image](https://user-images.githubusercontent.com/67020411/230735903-5985a4de-d318-449a-ab3d-75466fd95bcb.png)
+![image](https://user-images.githubusercontent.com/67020411/230736203-c7e433f9-30a9-4c35-8615-8046b3d7d001.png)
 
 ## How does filtering effect my correctly select models?
 
