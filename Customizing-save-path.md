@@ -32,7 +32,7 @@ Final path will be savepath/ dir_path/file_format
         "dir_format": "{model_username}/{responsetype}/{mediatype}",
         "file_format": "{filename}.{ext}",
         "textlength": "0",
-        "date": "{configpath}/{profile}/.data/{username}_{model_id}",
+        "date": ""MM-DD-YYYY",
         "metadata": "{configpath}/{profile}/.data/{username}_{model_id}"
     }
 }
