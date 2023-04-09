@@ -54,10 +54,18 @@ The command here will download all wall posts for selected model, and also like 
 ```
 
 # Running command in the background
+You need to pick at least one scraping method for daemon mode to work
 ```
- ofscraper --daemon 10
+ ofscraper --daemon 10 --posts all
 ```
 
+## silent mode
+Daemon mode will print to console by default if you want to suppress the output
+add the --silent arg
+
+```
+ofscraper --daemon 10 --posts all --silent
+```
 The script will run at minimum every 10 minutes
 If it takes longer then 10 minutes to finish then it will start as soon as the last run finishes
 
