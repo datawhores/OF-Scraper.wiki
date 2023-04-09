@@ -1,5 +1,5 @@
 ofscraper uses fuzzy search to make managing which models are selected easier
-This is an approximation search that attempts to good matches for the string you enter
+This is an approximation search that attempts to find good matches for the string you enter
 
 The confusing part of this process is which models are selected.
 
