@@ -8,7 +8,7 @@ comma separate list of which model you want to scrape
 ## Selecting all users
 
 ```
-
+ ofscraper --username ALL
 ```
 
 # Selecting Posts
