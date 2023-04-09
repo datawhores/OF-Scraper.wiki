@@ -107,6 +107,14 @@ Alternatively maybe only free accounts with active subscriptions
 ofscraper  --account-type free --sub-status active
 ```
 
+# Bypass dupe check
+By default content will be saved to a database to allow prevent duplicate downloads
+If you need to redownload previously downloaded content pass the --dupe arg
+
+```
+ofscraper --dupe
+```
+
 
 
 
