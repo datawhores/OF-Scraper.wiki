@@ -46,7 +46,7 @@ These actions can be combined together
 
 - posts
 - purchases
-- likes or unlike
+- likes or unlike (only 1 because liking and unliking all posts doesn't make sense)
 
 The command here will download all wall posts for selected model, and also like all posts
 ```
