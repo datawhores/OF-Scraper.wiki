@@ -74,11 +74,6 @@ If it takes longer then 10 minutes to finish then it will start as soon as the l
 
 It is possible to combine these options with the --username options but it is manly intended for those who are using the fuzzy search menu to select models or if you pass the --username ALL to extract all available models
 
-If you do something like
-```
-ofscraper --account-type free --username modelA
-```
-you need to make sure that modelA is valid for the filter selected
 
 ## Restrict by account type
 
@@ -113,6 +108,13 @@ Alternatively maybe only free accounts with active subscriptions
 ```
 ofscraper  --account-type free --sub-status active
 ```
+## Combining with --username arg
+
+you can technically do something like
+```
+ofscraper --account-type free --username modelA
+```
+but need to make sure that modelA is valid for the filter selected
 
 # Bypass dupe check
 By default content will be saved to a database to allow prevent duplicate downloads
