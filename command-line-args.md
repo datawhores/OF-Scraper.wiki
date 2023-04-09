@@ -23,7 +23,7 @@ Options
 - timeline
 - archived
 - stories
-- all  (added this option means scraping all the other options her)
+- all  (added this option means scraping all the other options here)
 - messages
 
 # Scraping paid content
