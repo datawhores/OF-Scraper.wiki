@@ -23,8 +23,9 @@ Options
 - timeline
 - archived
 - stories
-- all  (added this option means scraping all the other options here)
 - messages
+- all  (adding this option means scraping highlights,timeline,archived,stories, and messages)
+
 
 # Scraping paid content
 
