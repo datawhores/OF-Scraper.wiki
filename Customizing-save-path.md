@@ -84,7 +84,7 @@ The filename part of saved file
 
 {responsetype} = Posts,Messages,Paid,etc
 
-{media_type} = Images,Audios,Videos,etc
+{mediatype} = Images,Audios,Videos,etc
 
 {filename} = The media's filename.
 
