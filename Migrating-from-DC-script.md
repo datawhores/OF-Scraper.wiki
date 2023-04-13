@@ -27,7 +27,7 @@ Edit the metadata section in the config.json
 
 You can use these placeholders
 ```
-{site_name} = Onlyfans
+{sitename} = Onlyfans
 
 {first_letter} = first letter of model's username
 
