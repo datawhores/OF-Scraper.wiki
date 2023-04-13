@@ -46,7 +46,7 @@ Controls where metadata is saved
 
 You use these placeholders
 ```
-{site_name} = Onlyfans
+{sitename} = Onlyfans
 
 {first_letter} = first letter of model's username
 
