@@ -72,7 +72,7 @@ open issue if you need help
 The filename part of saved file
 
 ```
-{site_name} = Onlyfans
+{sitename} = Onlyfans
 
 {first_letter} = first letter of model's username
 
