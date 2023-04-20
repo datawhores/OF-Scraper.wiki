@@ -44,7 +44,7 @@ Note: This is in bytes
 ## metadata
 Controls where metadata is saved 
 
-You use these placeholders
+You can use these placeholders
 ```
 {sitename} = Onlyfans
 
