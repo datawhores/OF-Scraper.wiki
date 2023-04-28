@@ -36,8 +36,13 @@
 ## main_profile
 
 In most cases their is no need to changes this
-All your profile settings are store in a folder next to the config file
 
+Profiles are separated by directories in the config location.
+The value here is based on the name of the directory.
+
+Each directory can correspond to a different auth file. 
+
+Note: each profile will share the same config
 
 ## filter
 Controls which kind of content you want to download
@@ -51,7 +56,6 @@ Options are Images,Audios,Videos case insensitive
 Controls the max file to download
 
 Note: This is in bytes
-
 
 
 ## metadata
@@ -70,6 +74,13 @@ You can use these placeholders
 {profile} = current profile 
 
 ```
+### Migrating
+for more details about switching from DigitialCriminal's script
+
+https://github.com/excludedBittern8/ofscraper/wiki/Migrating-from-DC-script
+
+You will basically need to change this setting to map to your old metadata locations
+
 
 
 ## responsetype
@@ -84,14 +95,11 @@ pinned
 ```
 This feature allows you to use the responsetype placeholder to group downloads, but to go further and group multiple types of downloads in the same folder. Or remap downloads into a different folder based on responsetype. 
 
-For example you could group all stories and highlights, or put purchased and messages into a folder called 'Premium'
+For example you could group all stories and highlights, or put purchased and messages into a folder called 'Premium'.
+Another option would be to put timeline post into a folder called posts.
 
 The first value is the type of response it mapping too, you should not change this value. The second value is what value responsetype should remap to 
 
-# Migrating
-for more details about switching for DigitialCriminal's script
-
-https://github.com/excludedBittern8/ofscraper/wiki/Migrating-from-DC-script
 
 
 
