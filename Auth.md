@@ -1,6 +1,6 @@
 # General
 
-You have numerous options for how you want to retrieve auth information
+You have numerous options for how you want to retrieve auth information.
 If your able to then I would recommend using the cookie extractor options. It requires the least work once setup
 
 ## Cookie Extractor
