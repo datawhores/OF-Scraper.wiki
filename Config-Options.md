@@ -10,7 +10,7 @@
         "save_location": "/root/Data/ofscraper",
         "file_size_limit": 0,
         "dir_format": "{model_username}/{responsetype}/{mediatype}/",
-        "file_format": "{post_id}.{ext}",
+        "file_format": "{filename}.{ext}",
         "textlength": 0,
         "date": "MM-DD-YYYY",
         "metadata": "{configpath}/{profile}/.data/{model_username}_{model_id}",
