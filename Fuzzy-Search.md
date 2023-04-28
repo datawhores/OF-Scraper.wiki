@@ -43,9 +43,9 @@ It doesn't it only effects which models appear in the list for example
 ![image](https://user-images.githubusercontent.com/67020411/230736159-bdc9f4ec-87d7-48ac-9099-81743b52c785.png)
 
 Even though in the second image my previously selected options no longer appear, they are still selected.
-This can be seen by the (3) in paranthesis
+This can be seen by the (3) in parenthesis
 
-The paranthesis indicates the number of selected options
+The parenthesis indicates the number of selected options
 
 ## Unselecting
 
