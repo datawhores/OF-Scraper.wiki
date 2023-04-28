@@ -28,7 +28,9 @@ This is as easy as typing for example
 
 ![image](https://user-images.githubusercontent.com/67020411/230736225-1b24a4b3-d56f-4297-88bd-63e2d4815990.png)
 
-Typing 1 here filters out all other non-matching options an only 1 appears
+Typing 1 here filters out all other non-matching options
+
+The result is only 1 appears here
 
 ![image](https://user-images.githubusercontent.com/67020411/230736203-c7e433f9-30a9-4c35-8615-8046b3d7d001.png)
 
