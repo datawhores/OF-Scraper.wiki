@@ -45,6 +45,8 @@ It doesn't it only effects which models appear in the list for example
 Even though in the second image my previously selected options no longer appear, they are still selected.
 This can be seen by the (3) in paranthesis
 
+The paranthesis indicates the number of selected options
+
 ## Unselecting
 
 You need to change the filter to an empty string, or provide one that shows the model you want to remove
