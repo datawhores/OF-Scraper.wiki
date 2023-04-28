@@ -59,7 +59,7 @@ For all models
 ctrl- R
 ```
 
-For a single model you can hit hit
+For a single model you can hit
 ```
 home+right
 ```
