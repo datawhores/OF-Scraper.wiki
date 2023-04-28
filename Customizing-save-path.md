@@ -21,8 +21,6 @@ or
 where username is your login name
 
 # Editing Save path
-Final path will be savepath/ dir_path/file_format
-
 ```  
 {
     "config": {
