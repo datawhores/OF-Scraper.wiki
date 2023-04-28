@@ -10,7 +10,7 @@ comma separate list of which model you want to scrape
 ```
  ofscraper --username ALL
 ```
-note: what all users is can be effected by filters
+note: 'ALL' is effected by filters
 
 # Selecting Posts
 
@@ -24,7 +24,9 @@ Options
 - archived
 - stories
 - messages
-- all  (adding this option means scraping highlights,timeline,archived,stories, and messages)
+- purchased
+- pinned
+- all  (adding this option means scraping highlights,timeline,archived,stories,pinned,purchased and messages)
 
 
 # Scraping paid content
@@ -42,12 +44,12 @@ Options
  ofscraper --action unlike
 ```
 
-## Performing multiple action
+## Performing multiple actions
+
 
 These actions can be combined together
 
 - posts
-- purchases
 - likes or unlike (only 1 because liking and unliking all posts doesn't make sense)
 
 The command here will download all wall posts for selected model, and also like all posts
@@ -68,12 +70,12 @@ add the --silent arg
 ```
 ofscraper --daemon 10 --posts all --silent
 ```
-The script will run at minimum every 10 minutes
-If it takes longer then 10 minutes to finish then it will start as soon as the last run finishes
+The script will run at minimum every 10 minutes.
+If it takes longer then 10 minutes to finish. Then the next run will start as soon as the last run finishes
 
 # Filtering username list
 
-It is possible to combine these options with the --username options but it is manly intended for those who are using the fuzzy search menu to select models or if you pass the --username ALL to extract all available models
+It is possible to combine these options with the --username options. It is manly intended for those who are using the fuzzy search menu to select models or if you pass the --username ALL to extract all available models
 
 
 ## Restrict by account type
@@ -98,7 +100,7 @@ ofscraper  --renewal disabled
 ```
 
 ## Combining filters
-A common filter use might be to only scrape accounts that are set to expire
+A common way to use filters might be to only scrape accounts that are set to expire
 
 ```
 ofscraper  --account-type paid --sub-status active --renewal expired
@@ -115,11 +117,12 @@ you can technically do something like
 ```
 ofscraper --account-type free --username modelA
 ```
-but need to make sure that modelA is valid for the filter selected
+but you need to make sure that modelA is valid for the filter selected
 
 # Bypass dupe check
-By default content will be saved to a database to allow prevent duplicate downloads
-If you need to redownload previously downloaded content pass the --dupe arg
+By default content will be saved to a database to prevent duplicate downloads
+If you need to download all of the content available for a specific model pass the --dupe arg
+
 
 ```
 ofscraper --dupe
