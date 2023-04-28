@@ -103,16 +103,20 @@ The first value is the type of response it mapping too, you should not change th
 ```
 
 ```
-timeline -> maps to posts
-messages -> maps to premium
-archived -> maps to archived
-paid -> maps to premium
-stories -> maps to stories
-highlight -> maps to stories
-profile -> maps to archived
+dir_format": "{model_username}/{responsetype}/{mediatype}/",
 ```
-With "{model_username}/{responsetype}/{mediatype}/"
-all messages will go into "{model_username}/Premium/{mediatype}/"
+
+```
+timeline -> maps to posts -> files save to "{model_username}/Posts/{mediatype}/"
+messages -> maps to premium -> files save to "{model_username}/Premium/{mediatype}/"
+archived -> maps to archived -> files save to "{model_username}/Archived/{mediatype}/"
+paid -> maps to premium -> files save to "{model_username}/Premium/{mediatype}/"
+stories -> maps to stories -> files save to "{model_username}/Stories/{mediatype}/"
+highlight -> maps to stories  -> files save to "{model_username}/Stories/{mediatype}/"
+profile -> maps to archived  -> files save to "{model_username}/Profile/{mediatype}/"
+```
+
+
 
 
 
