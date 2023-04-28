@@ -115,5 +115,40 @@ open issue in repo if you need help
 Number of words max to include
 0 is full string
 
+# Remapping Responsetype
+
+## responsetype
+This feature allows you to use the responsetype placeholder to group downloads, but to go further and group multiple types of downloads in the same folder. Or remap downloads into a different folder based on responsetype. 
+
+For example you could group all stories and highlights, or put purchased and messages into a folder called 'Premium'.
+Another option would be to put timeline post into a folder called posts.
+
+The first value is the type of response it mapping too, you should not change this value. The second value is what value responsetype should remap to 
+
+### Example
+```
+"timeline": "posts",
+"message": "premium",
+"archived": "archived",
+"paid": "premium",
+"stories": "stories",
+"highlights": "stories",
+ "profile": "profile"
+```
+
+```
+dir_format": "{model_username}/{responsetype}/{mediatype}/"
+```
+
+```
+timeline -> maps to posts -> files save to "{model_username}/Posts/{mediatype}/"
+messages -> maps to premium -> files save to "{model_username}/Premium/{mediatype}/"
+archived -> maps to archived -> files save to "{model_username}/Archived/{mediatype}/"
+paid -> maps to premium -> files save to "{model_username}/Premium/{mediatype}/"
+stories -> maps to stories -> files save to "{model_username}/Stories/{mediatype}/"
+highlight -> maps to stories  -> files save to "{model_username}/Stories/{mediatype}/"
+profile -> maps to archived  -> files save to "{model_username}/Profile/{mediatype}/"
+```
+The default settings here are designed to maximize compatability with Digitalcriminal's script
 
 
