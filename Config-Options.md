@@ -8,13 +8,26 @@
     "config": {
         "main_profile": "main_profile",
         "save_location": "/root/Data/ofscraper",
+        "file_size_limit": 0,
         "dir_format": "{model_username}/{responsetype}/{mediatype}/",
-        "file_format": "{text}.{ext}",
-        "textlength": 20,
+        "file_format": "{post_id}.{ext}",
+        "textlength": 0,
         "date": "MM-DD-YYYY",
-       "file_size_limit": "",
-        "metadata": "{configpath}/{profile}/.data/{username}_{model_id}",
-        "filter": ""
+        "metadata": "{configpath}/{profile}/.data/{model_username}_{model_id}",
+        "filter": [
+            "Images",
+            "Audios",
+            "Videos"
+        ],
+        "responsetype": {
+            "post": "posts",
+            "message": "messages",
+            "archived": "archived",
+            "paid": "paid",
+            "stories": "stories",
+            "highlights": "highlights",
+            "profile": "profile"
+        }
     }
 }
 
@@ -57,6 +70,9 @@ You can use these placeholders
 {profile} = current profile 
 
 ```
+
+
+# responsetype
 
 for more details about switching for DigitialCriminal's script
 
