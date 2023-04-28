@@ -27,13 +27,27 @@ Final path will be savepath/ dir_path/file_format
 {
     "config": {
         "main_profile": "main_profile",
-        "save_location": "/root/ofscraper/Data",
-        "file_size_limit": "",
-        "dir_format": "{model_username}/{responsetype}/{mediatype}",
-        "file_format": "{filename}.{ext}",
-        "textlength": "0",
-        "date": ""MM-DD-YYYY",
-        "metadata": "{configpath}/{profile}/.data/{username}_{model_id}"
+        "save_location": "/root/Data/ofscraper",
+        "file_size_limit": 0,
+        "dir_format": "{model_username}/{responsetype}/{mediatype}/",
+        "file_format": "{post_id}.{ext}",
+        "textlength": 0,
+        "date": "MM-DD-YYYY",
+        "metadata": "{configpath}/{profile}/.data/{model_username}_{model_id}",
+        "filter": [
+            "Images",
+            "Audios",
+            "Videos"
+        ],
+        "responsetype": {
+            "timeline": "posts",
+            "message": "messages",
+            "archived": "archived",
+            "paid": "paid",
+            "stories": "stories",
+            "highlights": "highlights",
+            "profile": "profile"
+        }
     }
 }
 ```
