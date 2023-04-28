@@ -117,7 +117,6 @@ Number of words max to include
 
 # Remapping Responsetype
 
-## responsetype
 This feature allows you to use the responsetype placeholder to group downloads, but to go further and group multiple types of downloads in the same folder. Or remap downloads into a different folder based on responsetype. 
 
 For example you could group all stories and highlights, or put purchased and messages into a folder called 'Premium'.
