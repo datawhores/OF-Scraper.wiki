@@ -20,7 +20,7 @@
             "Videos"
         ],
         "responsetype": {
-            "post": "posts",
+            "timeline": "posts",
             "message": "messages",
             "archived": "archived",
             "paid": "paid",
