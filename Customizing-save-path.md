@@ -125,6 +125,7 @@ open issue in repo if you need help
 default is max number of words to include
 
 You can change this to max number of letters with --letter-count arg
+
 Note: 0 corresponds to no limit
 
 # Remapping Responsetype
