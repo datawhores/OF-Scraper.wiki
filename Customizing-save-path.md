@@ -102,8 +102,7 @@ The filename part of saved file
 
 {value} = Value of the content. Paid or Free.
 
-{text} = The media's text. This can be a dangerous option, we will try to limit the length of any filename to general OS limits.
-However this may not work in which cause files will fail to save. It might be a good idea to set the textlength field
+{text} = The media's text. Truncation of file names has been tested to fit with OS limits. However, it is still recommended to set a textlength limit.
 
 
 {date} = The post's creation date.
@@ -115,17 +114,18 @@ However this may not work in which cause files will fail to save. It might be a 
 
 
 ## date (optional)
-formatting is based on arrow formatting
+The synax for date is different, and does not use bracket
+syntax is based on arrow implementation
 
 see https://arrow.readthedocs.io/en/latest/guide.html#supported-tokens
-
-brackets are typically not used
 
 open issue in repo if you need help
 
 ## textlength
-Number of words max to include
-0 is full string
+default is max number of words to include
+
+You can change this to max number of letters with --letter-count arg
+Note: 0 corresponds to no limit
 
 # Remapping Responsetype
 
