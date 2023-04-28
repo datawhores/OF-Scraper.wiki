@@ -1,9 +1,9 @@
 # General
 
 You have numerous options for how you want to retrieve auth information.
-If your able to then I would recommend using the cookie extractor options. It requires the least work once setup
+If your able to then I would recommend using the cookie helper option. It requires the least work once setup
 
-## Cookie Extractor
+## Cookie Helper
 Follow the instructions here for how to install in your browser
 
 https://github.com/M-rcus/OnlyFans-Cookie-Helper
