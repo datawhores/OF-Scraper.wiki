@@ -120,14 +120,13 @@ ofscraper --account-type free --username modelA
 but you need to make sure that modelA is valid for the filter selected
 
 
-# Restrict text placeholder by letter count
+# Restrict text placeholder
 By default textlength will correspond to the number of words max you want
 
 pass in the --letter-count arg to change this to max number of letters
 
-
 ```
-ofscraper --dupe
+ofscraper --letter-count
 ```
 
 # Bypass dupe check
