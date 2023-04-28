@@ -84,21 +84,35 @@ You will basically need to change this setting to map to your old metadata locat
 
 
 ## responsetype
-```
-hightlights
-timeline
-archived
-stories
-messages
-purchased
-pinned
-```
 This feature allows you to use the responsetype placeholder to group downloads, but to go further and group multiple types of downloads in the same folder. Or remap downloads into a different folder based on responsetype. 
 
 For example you could group all stories and highlights, or put purchased and messages into a folder called 'Premium'.
 Another option would be to put timeline post into a folder called posts.
 
 The first value is the type of response it mapping too, you should not change this value. The second value is what value responsetype should remap to 
+
+### Example
+```
+"timeline": "posts",
+"message": "premium",
+"archived": "archived",
+"paid": "premium",
+"stories": "stories",
+"highlights": "stories",
+ "profile": "profile"
+```
+
+```
+timeline -> maps to posts
+messages -> maps to premium
+archived -> maps to archived
+paid -> maps to premium
+stories -> maps to stories
+highlight -> maps to stories
+profile -> maps to archived
+```
+With "{model_username}/{responsetype}/{mediatype}/"
+all messages will go into "{model_username}/Premium/{mediatype}/"
 
 
 
