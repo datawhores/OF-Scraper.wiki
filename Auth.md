@@ -26,7 +26,7 @@ For more details you can go to the manual section below, you don't have to worry
 
 # Manual
 
-If you click on fill every form manually then a prompt for each field will appear 
+This option will have you manual fill all the required information
 
 ```json
 {
