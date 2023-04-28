@@ -21,11 +21,11 @@
         ],
         "responsetype": {
             "timeline": "posts",
-            "message": "messages",
+            "message": "premium",
             "archived": "archived",
-            "paid": "paid",
+            "paid": "premium",
             "stories": "stories",
-            "highlights": "highlights",
+            "highlights": "stories",
             "profile": "profile"
         }
     }
