@@ -103,7 +103,7 @@ The first value is the type of response it mapping too, you should not change th
 ```
 
 ```
-dir_format": "{model_username}/{responsetype}/{mediatype}/",
+dir_format": "{model_username}/{responsetype}/{mediatype}/"
 ```
 
 ```
