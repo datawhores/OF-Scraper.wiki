@@ -119,6 +119,17 @@ ofscraper --account-type free --username modelA
 ```
 but you need to make sure that modelA is valid for the filter selected
 
+
+# Restrict text placeholder by letter count
+By default textlength will correspond to the number of words max you want
+
+pass in the --letter-count arg to change this to max number of letters
+
+
+```
+ofscraper --dupe
+```
+
 # Bypass dupe check
 By default content will be saved to a database to prevent duplicate downloads
 If you need to download all of the content available for a specific model pass the --dupe arg
