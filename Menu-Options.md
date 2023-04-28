@@ -27,6 +27,7 @@ Each profile is tied to a single account, so if you want to have more then one a
 ![image](https://user-images.githubusercontent.com/67020411/230734909-5ad9c464-4984-4594-a0de-676344b84697.png)
 
 If you want to avoid digging for where the config file is located, used this to change settings from within the script
+
 Your previous selections will be provided, and you will have an opportunity to edit them
 
 # Edit auth.json
