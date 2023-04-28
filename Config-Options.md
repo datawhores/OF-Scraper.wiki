@@ -72,8 +72,20 @@ You can use these placeholders
 ```
 
 
-# responsetype
+## responsetype
+```
+hightlights
+timeline
+archived
+stories
+messages
+purchased
+pinned
+```
+Instead of mapping the name of responsetype from the labels above. This remaps the value to one given by the user.
+In other words, highlights will typically map to highlights by default. With responsetype you can change the mapping to stories, and put it in the same folder as 'stories'
 
+# Migrating
 for more details about switching for DigitialCriminal's script
 
 https://github.com/excludedBittern8/ofscraper/wiki/Migrating-from-DC-script
