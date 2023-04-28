@@ -161,6 +161,6 @@ stories -> maps to stories -> files save to "{model_username}/Stories/{mediatype
 highlight -> maps to stories  -> files save to "{model_username}/Stories/{mediatype}/"
 profile -> maps to archived  -> files save to "{model_username}/Profile/{mediatype}/"
 ```
-The default settings here are designed to maximize compatability with Digitalcriminal's script
+The default settings here are designed to maximize compatibility with Digitalcriminal's script
 
 
