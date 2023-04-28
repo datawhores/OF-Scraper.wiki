@@ -29,12 +29,6 @@ Options
 - all  (adding this option means scraping highlights,timeline,archived,stories,pinned,purchased and messages)
 
 
-# Scraping paid content
-
-```
- ofscraper --purchased
-```
-
 # Liking/Unliking content
 ```
  ofscraper --action like
