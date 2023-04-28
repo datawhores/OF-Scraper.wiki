@@ -82,8 +82,11 @@ messages
 purchased
 pinned
 ```
-Instead of mapping the name of responsetype from the labels above. This remaps the value to one given by the user.
-In other words, highlights will typically map to highlights by default. With responsetype you can change the mapping to stories, and put it in the same folder as 'stories'
+This feature allows you to use the responsetype placeholder to group downloads, but to go further and group multiple types of downloads in the same folder. Or remap downloads into a different folder based on responsetype. 
+
+For example you could group all stories and highlights, or put purchased and messages into a folder called 'Premium'
+
+The first value is the type of response it mapping too, you should not change this value. The second value is what value responsetype should remap to 
 
 # Migrating
 for more details about switching for DigitialCriminal's script
