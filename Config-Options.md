@@ -19,6 +19,7 @@
             "Audios",
             "Videos"
         ],
+        "mp4decrypt":"/root/ofscraper/bin/mp4decrypt",
         "responsetype": {
             "timeline": "posts",
             "message": "premium",
