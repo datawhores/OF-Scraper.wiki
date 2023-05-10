@@ -82,6 +82,17 @@ https://github.com/excludedBittern8/ofscraper/wiki/Migrating-from-DC-script
 
 You will basically need to change this setting to map to your old metadata locations
 
+# mp4decrypt
+
+decryption is required for certain content
+use this to set the path mp4decrypt for you system
+
+This is not installed with pip and must be retrieved desperately
+https://github.com/datawhores/ofscraper/tree/main/bin
+or 
+https://www.bento4.com/downloads/
+
+you only need mp4decrypt or mp4decrypt.exe other files can be deleted
 
 
 ## responsetype
