@@ -7,27 +7,29 @@
 {
     "config": {
         "main_profile": "main_profile",
-        "save_location": "/root/Data/ofscraper",
+        "save_location": "/Onlyfans",
         "file_size_limit": 0,
         "dir_format": "{model_username}/{responsetype}/{mediatype}/",
         "file_format": "{filename}.{ext}",
         "textlength": 0,
         "date": "MM-DD-YYYY",
-        "metadata": "{configpath}/{profile}/.data/{model_username}_{model_id}",
+        "metadata": "{save_location}/Metadata",
         "filter": [
             "Images",
             "Audios",
             "Videos"
         ],
-        "mp4decrypt":"/root/ofscraper/bin/mp4decrypt",
+        "mp4decrypt": "/root/ofscraper/bin/mp4decrypt",
+        "discord": "",
         "responsetype": {
             "timeline": "posts",
-            "message": "premium",
+            "message": "messages",
             "archived": "archived",
-            "paid": "premium",
+            "paid": "messages",
             "stories": "stories",
             "highlights": "stories",
-            "profile": "profile"
+            "profile": "profile",
+            "pinned": "posts"
         }
     }
 }
