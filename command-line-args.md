@@ -18,6 +18,13 @@ comma separate list of what you which posts you want to download content from
 ```
  ofscraper --posts highlights,timeline
 ```
+
+multiple calls
+
+```
+ ofscraper --posts highlights --posts timeline
+```
+Duplicates will be removed
 Options
 - hightlights
 - timeline
