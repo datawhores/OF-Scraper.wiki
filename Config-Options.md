@@ -120,6 +120,11 @@ The first value is the type of response it mapping too, you should not change th
 dir_format": "{model_username}/{responsetype}/{mediatype}/"
 ```
 
+# discord
+```
+
+```
+
 ```
 timeline -> maps to posts -> files save to "{model_username}/Posts/{mediatype}/"
 messages -> maps to premium -> files save to "{model_username}/Premium/{mediatype}/"
