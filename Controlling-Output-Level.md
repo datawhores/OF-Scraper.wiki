@@ -23,7 +23,7 @@ Available for all output destinations
 
 ```
 
-**Normal**
+**NORMAL**
 
 ```
 This is the default level of output to the console
