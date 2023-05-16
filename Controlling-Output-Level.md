@@ -4,39 +4,37 @@ With the release of 1.9 you now have more control over the level of output, and 
 
 **OFF**
 ```
-Since all output for discord or log file are optional you can completely disable them by setting them to OFF
-This is the default
+This can be used to turn discord or log file logging off
 ```
 
 **PROMPT**
 ```
-This is used for output to the console
-This will show the bare minimum manly prompts, and information that relates to those prompts
-
-This will disable all progress bars, and information regarding the status of the program
+prompts and some output is required to run the program in certain cases.
+This is only available for output to the console, and sets the amount of output to the lowest possible
 ```
+
 **LOW**
 
 ```
-This is meant to give general status of how the program is running.
-In this mode all progress bars will be disabled
+Turns off all progress bars 
+Shows barebones information about the status of the program as it is running
+
 ```
 
 **Normal**
 
 ```
-Same level of output as in previous versions
+This is the default level of output to the console
+Progress bars will be shown in console, along with all general status messages
 
-Progress bars will be displayed
-General status messages will be displayed
+discord, and log file fill will receive all general status messages
+
 ```
 
 **DEBUG**
 
 ```
-Shows all output from previous levels
-In additional debug messages are shown
-Tracebacks from crashes will also be shown 
+Adds debugger messages and tracebacks to 'Normal'
 
 ```
 
