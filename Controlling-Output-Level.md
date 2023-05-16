@@ -3,6 +3,8 @@ With the release of 1.9 you now have more control over the level of output
 **OFF**
 ```
 This can be used to turn discord or log file logging off
+
+These outputs are disabled by default
 ```
 
 **PROMPT**
