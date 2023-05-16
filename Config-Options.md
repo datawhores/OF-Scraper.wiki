@@ -122,7 +122,12 @@ dir_format": "{model_username}/{responsetype}/{mediatype}/"
 
 # discord
 ```
+Push updates to discord using webhooks
+for setup see
 
+https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks
+
+You need to add the url, and pass the --discord argument when running the script
 ```
 
 ```
