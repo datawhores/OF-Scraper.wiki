@@ -25,7 +25,8 @@ multiple calls
  ofscraper --posts highlights --posts timeline
 ```
 Duplicates will be removed
-Options
+
+## Options
 - hightlights
 - timeline
 - archived
