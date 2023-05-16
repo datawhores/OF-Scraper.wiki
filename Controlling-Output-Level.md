@@ -1,5 +1,6 @@
-With the release of 1.9 you now have more control over the level of output, and output source
+With the release of 1.9 you now have more control over the level of output
 
+The level shown below can be used for the --discord,--output, --log arguments
 
 
 **OFF**
