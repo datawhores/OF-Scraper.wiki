@@ -2,6 +2,9 @@
 
 You can change the default metadata or where the script looks for database files in config.json
 
+Using your old metadata files from DigitalCriminals script allows for them to be used for dupe check right away
+additional new files will be appended to the files 
+
 # Config File Location
 
 ## Windows
@@ -36,5 +39,47 @@ You can use these placeholders
 {model_id}= unique id number for model
 {configpath}= parent dir of config.json
 {profile} = current profile 
+{save_path} = returns the parsed path from 'save_path' option
 
 ```
+
+# Example 
+
+Lets say you have this common setup for storing metadata /Onlyfans/Modelx/Metadata where ModelX can be replaced with any username
+
+This is a config that could be used in this case
+Pay attention to the save_path and metadata arguments
+```
+{
+    "config": {
+        "main_profile": "main_profile",
+        "save_location": "/Onlyfans",
+        "file_size_limit": 0,
+        "dir_format": "{model_username}/{responsetype}/{mediatype}/",
+        "file_format": "{filename}.{ext}",
+        "textlength": 0,
+        "date": "MM-DD-YYYY",
+        "metadata": "{save_location}/Metadata",
+        "filter": [
+            "Images",
+            "Audios",
+            "Videos"
+        ],
+        "mp4decrypt": "/root/ofscraper/bin/mp4decrypt",
+        "discord": "",
+        "responsetype": {
+            "timeline": "posts",
+            "message": "messages",
+            "archived": "archived",
+            "paid": "messages",
+            "stories": "stories",
+            "highlights": "stories",
+            "profile": "profile",
+            "pinned": "posts"
+        }
+    }
+}
+'''
+
+
+  
