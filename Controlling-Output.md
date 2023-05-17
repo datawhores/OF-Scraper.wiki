@@ -1,3 +1,16 @@
+# Output Streams
+
+## Discord
+outputs to discord channel
+
+## Output
+output to the console
+
+## Log
+output to logfile within the config folder
+
+# Output LEVEL
+
 With the release of 1.9 you now have more control over the level of output
 
 **OFF**
