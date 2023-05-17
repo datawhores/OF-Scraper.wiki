@@ -98,9 +98,10 @@ you only need mp4decrypt or mp4decrypt.exe other files can be deleted
 
 # textlength
 
-Restricts the length of text placeholder to the number of words
-to restrict by letter count pass the --letter-count
-0 represents unlimited text
+Restricts the length of text placeholder to the number of words `0` represents unlimited text
+
+to restrict by letter count  `--letter-count`
+
 
 ## responsetype
 This feature allows you to use the responsetype placeholder to group downloads, but to go further and group multiple types of downloads in the same folder. Or remap downloads into a different folder based on responsetype. 
