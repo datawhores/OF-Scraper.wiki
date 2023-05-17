@@ -67,7 +67,10 @@ You need to pick at least one scraping method for daemon mode to work
 
 ## silent mode
 Daemon mode will print to console by default if you want to suppress the output
-add the --silent arg
+add the --output prompt
+
+This will suppress all outputs other then required prompts
+
 
 ```
 ofscraper --daemon 10 --posts all --silent
