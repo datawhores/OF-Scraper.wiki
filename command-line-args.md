@@ -154,7 +154,7 @@ see: https://github.com/datawhores/ofscraper/wiki/Controlling-Output-Level
 ofscraper --discord normal
 ```
 
-output to log file
+output to log file within config folder
 
 ```
 ofscraper --log normal
