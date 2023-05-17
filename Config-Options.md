@@ -100,7 +100,7 @@ you only need mp4decrypt or mp4decrypt.exe other files can be deleted
 
 Restricts the length of text placeholder to the number of words `0` represents unlimited text
 
-to restrict by letter count  `--letter-count`
+to restrict by letter count pass  `--letter-count` argument
 
 
 ## responsetype
