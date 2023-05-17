@@ -96,7 +96,7 @@ https://www.bento4.com/downloads/
 
 you only need mp4decrypt or mp4decrypt.exe other files can be deleted
 
-#textlength
+# textlength
 
 Restricts the length of text placeholder to the number of words
 to restrict by letter count pass the --letter-count
