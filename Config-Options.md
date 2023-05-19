@@ -20,6 +20,7 @@
             "Videos"
         ],
         "mp4decrypt": "/root/ofscraper/bin/mp4decrypt",
+        "ffmpeg":"/root/ofscraper/bin/ffmpeg",
         "discord": "",
         "responsetype": {
             "timeline": "posts",
