@@ -39,7 +39,7 @@ You can use these placeholders
 {model_id}= unique id number for model
 {configpath}= parent dir of config.json
 {profile} = current profile 
-{save_path} = returns the parsed path from 'save_path' option
+{save_location} = returns the parsed path from 'save_location' option
 
 ```
 
