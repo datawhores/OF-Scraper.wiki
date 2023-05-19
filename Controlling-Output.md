@@ -22,8 +22,8 @@ These outputs are disabled by default
 
 **PROMPT**
 ```
-prompts and some output is required to run the program in certain cases.
-This is only available for output to the console, and sets the amount of output to the lowest possible
+prompts and some output to the console is required to run the program in certain cases.
+This sets the console output to strictly what is required. Passing a scraping action and usernames should disable most if not all output
 ```
 
 **LOW**
