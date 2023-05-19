@@ -56,11 +56,11 @@ where the {} values will be replaced with the placeholders described below
 
 
 
-## save_path
+## save_location
 This is the root of all saved files
 
 ## dir_path
-relative path within save_path to save files
+relative path within save_location to save files
 ```
 {date}=The post's creation date, see date section for formatting
 open issue if you need help
