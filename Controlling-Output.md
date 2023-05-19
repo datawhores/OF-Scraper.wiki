@@ -3,11 +3,30 @@
 ## Discord
 outputs to discord channel
 
+### LEVELS
+
+* OFF
+* LOW
+* NORMAL
+* DEBUG
+
 ## Output
 output to the console
 
+### LEVELS
+
+* PROMPT
+* LOW
+* NORMAL
+* DEBUG
+
 ## Log
 output to logfile within the config folder
+
+* OFF
+* LOW
+* NORMAL
+* DEBUG
 
 # Output LEVEL
 
