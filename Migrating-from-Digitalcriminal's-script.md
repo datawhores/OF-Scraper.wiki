@@ -48,7 +48,7 @@ You can use these placeholders
 Lets say you have this common setup for storing metadata /Onlyfans/Modelx/Metadata where ModelX can be replaced with any username
 
 This is a config that could be used in this case
-Pay attention to the save_path and metadata arguments
+Pay attention to the save_location and metadata arguments
 ```
 {
     "config": {
