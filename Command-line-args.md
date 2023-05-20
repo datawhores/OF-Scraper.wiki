@@ -147,6 +147,10 @@ Filers at or after the given date
 ofscraper --after
 ```
 
+## Valid Inputs
+``` YYYY-MM-DD, YYYY-M-DD, YYYY-M-D, YYYY/MM/DD, YYYY/M/DD, YYYY/M/D, YYYY.MM.DD, YYYY.M.DD, YYYY.M.D, YYYYMMDD, YYYY-DDDD, YYYYDDDD, YYYY-MM, YYYY/MM, YYYY.MM, YYYY, W```
+
+
 
 # output options
 see: https://github.com/datawhores/ofscraper/wiki/Controlling-Output-Level
