@@ -65,16 +65,6 @@ You need to pick at least one scraping method for daemon mode to work
  ofscraper --daemon 10 --posts all
 ```
 
-## silent mode
-Daemon mode will print to console by default if you want to suppress the output
-add the --output prompt
-
-This will suppress all outputs other then required prompts
-
-
-```
-ofscraper --daemon 10 --posts all --silent
-```
 The script will run at minimum every 10 minutes.
 If it takes longer then 10 minutes to finish. Then the next run will start as soon as the last run finishes
 
