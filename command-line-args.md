@@ -133,27 +133,24 @@ If you need to download all of the content available for a specific model pass t
 ofscraper --dupe
 ```
 
-# output options
-output to discord using webhook
+# Filter Post by Date
 
-These options can be combined
-For more information about what 'normal' and 'debug' 
+## Before
+Filers at or before the given date
+```
+ofscraper --before 
+```
+
+## After
+Filers at or after the given date
+```
+ofscraper --after
+```
+
+
+# output options
 see: https://github.com/datawhores/ofscraper/wiki/Controlling-Output-Level
 
-```
-ofscraper --discord normal
-```
-
-output to log file within config folder
-
-```
-ofscraper --log normal
-```
-output to console
-
-```
-ofscraper --output debug
-```
 
 
 
