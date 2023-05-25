@@ -105,13 +105,13 @@ to restrict by letter count pass  `--letter-count` argument
 
 
 ## responsetype
-This feature allows you to use the responsetype placeholder to group downloads, but to go further and group multiple types of downloads in the same folder. Or remap downloads into a different folder based on responsetype. 
+This is only used for remapping values for {responsetype}
+for example
 
-For example you could group all stories and highlights, or put purchased and messages into a folder called 'Premium'.
-Another option would be to put timeline post into a folder called posts.
+"timeline": "posts"
+timeline is the initial value, and posts is what it will be remapped to when downloading
 
-The first value is the type of response it mapping too, you should not change this value. The second value is what value responsetype should remap to 
-
+The initial values match with the accepted values for --posts argument
 ### Example
 ```
 "timeline": "posts",
