@@ -1,3 +1,6 @@
+See: https://github.com/datawhores/OF-Scraper/wiki/Setting-metadata-path 
+for general info
+
 # Example 
 
 Lets say you have this common setup for storing metadata /Onlyfans/Modelx/Metadata where ModelX can be replaced with any username
