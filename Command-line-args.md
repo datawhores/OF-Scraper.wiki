@@ -136,21 +136,31 @@ ofscraper --dupe
 # Filter Post by Date
 
 ## Before
-Filers at or before the given date
+Filters at or before the given date 
+Works for downloading, liking posts, and unliking posts
 ```
-ofscraper --before 
+ofscraper --before date
 ```
 
 ## After
-Filers at or after the given date
+Filters at or after the given date
+Works for downloading, liking posts, and unliking posts
 ```
-ofscraper --after
+ofscraper --after date
 ```
 
 ## Valid Inputs
 ``` YYYY-MM-DD, YYYY-M-DD, YYYY-M-D, YYYY/MM/DD, YYYY/M/DD, YYYY/M/D, YYYY.MM.DD, YYYY.M.DD, YYYY.M.D, YYYYMMDD, YYYY-DDDD, YYYYDDDD, YYYY-MM, YYYY/MM, YYYY.MM, YYYY```
 
+# Advanced Args
 
+## --users-first
+
+Changes the order of downloading to retrieve links for all selected users first
+This means waiting longer for downloads to start, but this can be useful in certain situations
+```
+ofscraper --user-first
+```
 
 # output options
 see: https://github.com/datawhores/ofscraper/wiki/Controlling-Output-Level
