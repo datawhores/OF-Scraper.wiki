@@ -4,8 +4,8 @@
 outputs to discord channel
 
 ### LEVELS
-
 * OFF
+* STATS
 * LOW
 * NORMAL
 * DEBUG
@@ -50,10 +50,17 @@ This sets the console output to strictly what is required. Passing a scraping ac
 ```
 Turns off all progress bars 
 Shows barebones information about the status of the program as it is running
-
+Also shows avatars
 Available for all output destinations
+```
+
+**STATS**
+```
+
+Slight modification to LOW no avatars will be shown
 
 ```
+
 
 **NORMAL**
 
