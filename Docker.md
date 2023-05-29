@@ -1,7 +1,7 @@
-Note: Binaries are no longer stored in github
-you will have mount using volumes or store in config
-
 # Volumes
+Note: Binaries are no longer stored in github
+you will have use one of these mounts to store the binary files
+autodownloader puts files in /root/.config/ofscraper/bin
 
 | host | docker|use | required |
 | ------------- | ------------- | ------------- | ------------- |
