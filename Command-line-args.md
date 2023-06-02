@@ -70,49 +70,44 @@ If it takes longer then 10 minutes to finish. Then the next run will start as so
 
 # Filtering username list
 
-It is possible to combine these options with the --username options. It is manly intended for those who are using the fuzzy search menu to select models or if you pass the --username ALL to extract all available models
+## Version >2.1
+--username will now override any restrictions that --filter create
+The only exception now will be if you pass the ALL method, which will result in the resulting list being filtered
 
 
 ## Restrict by account type
 
 This will restrict the program to only interact with free accounts
 ```
- ofscraper --account-type free
+ ofscraper --account-type free --username ALL
 ```
 
 ## Restrict by subscription status
 This can be used to scrape for example messages from expired accounts
 
 ```
-ofscraper --sub-status expired --posts messages
+ofscraper --sub-status expired --posts messages --username ALL
 ```
 
 ## Restrict by renewal status
 You can use this option to scrape only accounts that will expire
 
 ```
-ofscraper  --renewal disabled
+ofscraper  --renewal disabled --username ALL
 ```
 
 ## Combining filters
 A common way to use filters might be to only scrape accounts that are set to expire
 
 ```
-ofscraper  --account-type paid --sub-status active --renewal expired
+ofscraper  --account-type paid --sub-status active --renewal expired --username ALL
 ```
 
 Alternatively maybe only free accounts with active subscriptions
 
 ```
-ofscraper  --account-type free --sub-status active
+ofscraper  --account-type free --sub-status active --username ALL
 ```
-## Combining with --username arg
-
-you can technically do something like
-```
-ofscraper --account-type free --username modelA
-```
-but you need to make sure that modelA is valid for the filter selected
 
 
 # Restrict text placeholder
