@@ -29,9 +29,9 @@ Pay attention to the save_location and metadata arguments
             "timeline": "posts",
             "message": "messages",
             "archived": "archived",
-            "paid": "messages",
+            "paid": "paid",
             "stories": "stories",
-            "highlights": "stories",
+            "highlights": "highlights",
             "profile": "profile",
             "pinned": "posts"
         }
