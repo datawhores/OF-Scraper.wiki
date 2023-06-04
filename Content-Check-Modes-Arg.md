@@ -37,9 +37,11 @@ Should contain accepted urls line separated
 
 
 ## Accepted urls
+
+```
 https://onlyfans.com/model -> model main page
 https://onlyfans.com/1113331313/model -> post page
-
+```
 
 # Msg_check mode
 To not repeat message check mode is the same as post_check the only difference is the type of posts accepted
