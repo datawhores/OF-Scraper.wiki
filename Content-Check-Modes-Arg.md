@@ -5,12 +5,17 @@ These modes display a image based on the API, and information from the internal 
 # Post Check Mode
 
 This is for checking posts on the main timeline
-For this mode you must add the --url or --file argument
+1. you must add the --url or --file argument
+2. You can combine the previous args
+3. --url can be split by comma or passed multiple times
+4. --file can only be passed once, and does not spit string will be interpreted as single url
 
+
+
+## Examples
 ``
 ofscraper post_check --url url,url,url
 ``
-or 
 
 ``
 ofscraper post_check --url url --url url
@@ -18,6 +23,10 @@ ofscraper post_check --url url --url url
 
 ``
 ofscraper post_check --file file
+``
+
+``
+ofscraper post_check --file file --url url
 ``
 
 # Getting latest content
