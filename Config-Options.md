@@ -26,11 +26,11 @@
             "timeline": "posts",
             "message": "messages",
             "archived": "archived",
-            "paid": "messages",
+            "paid": "paid",
             "stories": "stories",
-            "highlights": "stories",
+            "highlights": "highlights",
             "profile": "profile",
-            "pinned": "posts"
+            "pinned": "pinned"
         }
     }
 }
@@ -104,7 +104,7 @@ Restricts the length of text placeholder to the number of words `0` represents u
 to restrict by letter count pass  `--letter-count` argument
 
 
-## Responsetype
+# Responsetype
 This is only used for remapping values for {responsetype}
 Empty values or "" will use the the programs default values
 
