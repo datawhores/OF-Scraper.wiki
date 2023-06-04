@@ -45,6 +45,7 @@ https://onlyfans.com/1113331313/model -> post page
 
 # Msg_check mode
 To not repeat message check mode is the same as post_check the only difference is the type of posts accepted
+
 Since there is no way to link to a specific post if cache is expired then all messages must be scrape
 
 ## Examples
