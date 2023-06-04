@@ -2,14 +2,16 @@ These modes display a image based on the API, and information from the internal 
 
 ![](https://github.com/datawhores/OF-Scraper/blob/0c072a6254d97d0e216e266e37250bd95793bfad/media/dp.png)
 
+It uses cache to speed things up
+Also now the cache is created as you scrape. So if you scape at least once you should be able to quickly see somewhat up to date information without having to wait for onlyfans to provide the information 
+
 # Post Check Mode
 
-This is for checking posts on the main timeline
+This is for checking posts on the main timeline or paid content via the post url
 1. you must add the --url or --file argument
 2. You can combine the previous args
 3. --url can be split by comma or passed multiple times
 4. --file can only be passed once, and does not spit string will be interpreted as single url
-
 
 
 ## Examples
@@ -29,10 +31,63 @@ ofscraper post_check --file file
 ofscraper post_check --file file --url url
 ``
 
+## File
+Should contain accepted urls line separated
+
+
+## Accepted urls
+https://onlyfans.com/model -> model main page
+https://onlyfans.com/1113331313/model -> post page
+
+
+# Msg_check mode
+To not repeat message check mode is the same as post_check the only difference is the type of posts accepted
+Since there is no way to link to a specific post if cache is expired then all messages must be scrape
+
+## Examples
+Again all the previous examples will work
+``
+ofscraper msg_check --url url,url,url
+``
+## Accepted url
+https://onlyfans.com/my/chats/chat/11131313/
+
+## paid_check mode
+
+Scrapes paid content via username
+
+1. you must add the --username or --file argument
+2. You can combine the previous args
+3. --username can be split by comma or passed multiple times
+4. --file can only be passed once, and does not spit string will be interpreted as single username
+
+
+## Examples
+``
+ofscraper paid_check --username username,username
+``
+
+``
+ofscraper paid_check --url username --url username
+``
+
+``
+ofscraper paid_check --file file
+``
+
+``
+ofscraper paid_check --file file --username username
+``
+
+## File
+Should contain usernames line separated
+
+
+
 # Getting latest content
 
 For each of these modes information for each model is cached for 24 hours.
-add the --force argument to any of the modes to retrive the latest content
+add the --force argument to any of the modes to retrieve the latest content
 
 ```
 ofscraper msg_check --url url --force
