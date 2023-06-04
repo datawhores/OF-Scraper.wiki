@@ -104,15 +104,17 @@ Restricts the length of text placeholder to the number of words `0` represents u
 to restrict by letter count pass  `--letter-count` argument
 
 
-## responsetype
+## Responsetype
 This is only used for remapping values for {responsetype}
-for example
+Empty values or "" will use the the programs default values
 
-"timeline": "posts"
-timeline is the initial value, and posts is what it will be remapped to when downloading
+### Version >2.1
+any  value mapped will no longer be autocapitalized
+
 
 The initial values match with the accepted values for --posts argument
 ### Example
+This is to show use the responsemap to group messages, and paid content into the same folder
 ```
 "timeline": "posts",
 "message": "premium",
