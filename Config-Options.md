@@ -105,11 +105,12 @@ to restrict by letter count pass  `--letter-count` argument
 
 
 # Responsetype
-This is only used for remapping values for {responsetype}
+This is only used for remapping values for the {responsetype} placeholder
+
 Empty values or "" will use the the programs default values
 
 ### Version >2.1
-any  value mapped will no longer be autocapitalized
+any  value mapped will no longer be auto-capitalized
 
 
 The initial values match with the accepted values for --posts argument
