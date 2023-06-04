@@ -3,7 +3,8 @@ These modes display a image based on the API, and information from the internal 
 ![](https://github.com/datawhores/OF-Scraper/blob/0c072a6254d97d0e216e266e37250bd95793bfad/media/dp.png)
 
 It uses cache to speed things up
-Also now the cache is created as you scrape. So if you scape at least once you should be able to quickly see somewhat up to date information without having to wait for onlyfans to provide the information 
+
+Also now the cache is created as you scrape. So if you scape at least once a day you should be able to quickly see somewhat up to date information without having to wait for onlyfans to provide the information 
 
 # Post Check Mode
 
