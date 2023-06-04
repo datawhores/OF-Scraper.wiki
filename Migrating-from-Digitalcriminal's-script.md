@@ -26,14 +26,14 @@ Pay attention to the save_location and metadata arguments
         "mp4decrypt": "/root/ofscraper/bin/mp4decrypt",
         "discord": "",
         "responsetype": {
-            "timeline": "posts",
-            "message": "messages",
-            "archived": "archived",
-            "paid": "paid",
-            "stories": "stories",
-            "highlights": "highlights",
-            "profile": "profile",
-            "pinned": "posts"
+            "timeline": "Posts",
+            "message": "Messages",
+            "archived": "Archived",
+            "paid": "Paid",
+            "stories": "Stories",
+            "highlights": "Highlights",
+            "profile": "Profile",
+            "pinned": "Posts"
         }
     }
 }
