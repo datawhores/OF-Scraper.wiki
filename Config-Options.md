@@ -23,14 +23,14 @@
         "ffmpeg":"/root/ofscraper/bin/ffmpeg",
         "discord": "",
         "responsetype": {
-            "timeline": "posts",
-            "message": "messages",
-            "archived": "archived",
-            "paid": "paid",
-            "stories": "stories",
-            "highlights": "highlights",
-            "profile": "profile",
-            "pinned": "pinned"
+            "timeline": "Posts",
+            "message": "Messages",
+            "archived": "Archived",
+            "paid": "Paid",
+            "stories": "Stories",
+            "highlights": "Highlights",
+            "profile": "Profile",
+            "pinned": "Pinned"
         }
     }
 }
