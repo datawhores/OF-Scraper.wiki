@@ -8,7 +8,6 @@ comma separate list of which model you want to scrape
 ```
 
 ### Selecting all users
-
 ```
  ofscraper --username ALL
 ```
@@ -149,7 +148,6 @@ The script will run at minimum every 10 minutes.
 If it takes longer then 10 minutes to finish. Then the next run will start as soon as the last run finishes
 
 
-```
 # Modifications to  Filename
 
 ## Toggle letter count for textlength
