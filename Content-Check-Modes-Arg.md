@@ -49,11 +49,14 @@ Since there is no way to link to a specific post if cache is expired then all me
 
 ## Examples
 Again all the previous examples will work
+
 ``
 ofscraper msg_check --url url,url,url
 ``
 ## Accepted url
+```
 https://onlyfans.com/my/chats/chat/11131313/
+```
 
 ## paid_check mode
 
