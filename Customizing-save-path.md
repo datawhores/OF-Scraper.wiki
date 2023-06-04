@@ -38,13 +38,15 @@ where username is your login name
             "Videos"
         ],
         "responsetype": {
-            "timeline": "posts",
-            "message": "messages",
-            "archived": "archived",
-            "paid": "paid",
-            "stories": "stories",
-            "highlights": "highlights",
-            "profile": "profile"
+            "timeline": "Posts",
+            "message": "Messages",
+            "archived": "Archived",
+            "paid": "Paid",
+            "stories": "Stories",
+            "highlights": "Highlights",
+            "profile": "Profile",
+            "pinned": "Pinned"
+
         }
     }
 }
