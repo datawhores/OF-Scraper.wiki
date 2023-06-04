@@ -126,7 +126,7 @@ ofscraper --skip-timed
  ofscraper --action unlike
 ```
 
-## Performing multiple actions
+# Performing multiple actions
 
 
 These actions can be combined together
@@ -150,9 +150,9 @@ If it takes longer then 10 minutes to finish. Then the next run will start as so
 
 
 ```
+# Modifications to  Filename
 
-
-# Toggle letter count for textlength
+## Toggle letter count for textlength
 By default textlength will correspond to the number of words max you want
 
 pass in the --letter-count arg to change this to max number of letters
@@ -161,7 +161,7 @@ pass in the --letter-count arg to change this to max number of letters
 ofscraper --letter-count
 ```
 
-# Skip truncation
+## Skip truncation
 Truncation use common operating system file length restrictions to determine the best place to cut off a long file name
 to use the original file names pass --original
 pass in the --letter-count arg to change this to max number of letters
