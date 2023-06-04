@@ -53,21 +53,10 @@ Alternatively maybe only free accounts with active subscriptions
 
 ```
 ofscraper  --account-type free --sub-status active --username ALL
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+```
 # Selecting Posts
+
+## By post type
 
 comma separate list of what you which posts you want to download content from
 ```
@@ -90,6 +79,42 @@ Duplicates will be removed
 - purchased
 - pinned
 - all  (adding this option means scraping highlights,timeline,archived,stories,pinned,purchased and messages)
+
+# Bypass dupe check
+By default content will be saved to a database to prevent duplicate downloads
+If you need to download all of the content available for a specific model pass the --dupe arg
+
+
+```
+ofscraper --dupe
+```
+
+## Filter Post by Date
+
+### Before
+Filters at or before the given date 
+also Works for downloading, liking posts, and unliking posts
+```
+ofscraper --before date
+```
+
+### After
+Filters at or after the given date
+Works for downloading, liking posts, and unliking posts
+```
+ofscraper --after date
+```
+
+#### Valid Inputs
+``` YYYY-MM-DD, YYYY-M-DD, YYYY-M-D, YYYY/MM/DD, YYYY/M/DD, YYYY/M/D, YYYY.MM.DD, YYYY.M.DD, YYYY.M.D, YYYYMMDD, YYYY-DDDD, YYYYDDDD, YYYY-MM, YYYY/MM, YYYY.MM, YYYY```
+
+## Filtering Timed Post
+skip all timed post
+
+```
+ofscraper --skip-timed
+```
+
 
 
 # Liking/Unliking content
@@ -145,33 +170,6 @@ pass in the --letter-count arg to change this to max number of letters
 ofscraper --original
 ```
 
-# Bypass dupe check
-By default content will be saved to a database to prevent duplicate downloads
-If you need to download all of the content available for a specific model pass the --dupe arg
-
-
-```
-ofscraper --dupe
-```
-
-# Filter Post by Date
-
-## Before
-Filters at or before the given date 
-Works for downloading, liking posts, and unliking posts
-```
-ofscraper --before date
-```
-
-## After
-Filters at or after the given date
-Works for downloading, liking posts, and unliking posts
-```
-ofscraper --after date
-```
-
-## Valid Inputs
-``` YYYY-MM-DD, YYYY-M-DD, YYYY-M-D, YYYY/MM/DD, YYYY/M/DD, YYYY/M/D, YYYY.MM.DD, YYYY.M.DD, YYYY.M.D, YYYYMMDD, YYYY-DDDD, YYYYDDDD, YYYY-MM, YYYY/MM, YYYY.MM, YYYY```
 
 # Advanced Args
 
