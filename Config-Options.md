@@ -117,13 +117,13 @@ The initial values match with the accepted values for --posts argument
 ### Example
 This is to show use the responsemap to group messages, and paid content into the same folder
 ```
-"timeline": "posts",
-"message": "premium",
-"archived": "archived",
-"paid": "premium",
-"stories": "stories",
-"highlights": "stories",
- "profile": "profile"
+"timeline": "Posts",
+"message": "Premium",
+"archived": "Archived",
+"paid": "Premium",
+"stories": "Stories",
+"highlights": "Stories",
+ "profile": "Profile"
 ```
 
 ```
