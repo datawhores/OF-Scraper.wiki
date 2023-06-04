@@ -80,7 +80,7 @@ Duplicates will be removed
 - pinned
 - all  (adding this option means scraping highlights,timeline,archived,stories,pinned,purchased and messages)
 
-# Bypass dupe check
+## Bypass dupe check
 By default content will be saved to a database to prevent duplicate downloads
 If you need to download all of the content available for a specific model pass the --dupe arg
 
