@@ -1,16 +1,71 @@
-# Selecting models
+# Model Selection
+
+## Selecting from Commandline
 comma separate list of which model you want to scrape
 
 ```
  ofscraper --username name1,name
 ```
 
-## Selecting all users
+### Selecting all users
 
 ```
  ofscraper --username ALL
 ```
 'ALL' is effected by filters it is also case sensitive
+
+## Filtering username list
+
+### Version >2.1
+--username now has preference over any filters
+The result is that only the --usernames selected will be used
+The only exception is ALL which can be filtered 
+
+### Restrict by account type
+
+This will restrict the program to only interact with free accounts
+```
+ ofscraper --account-type free --username ALL
+```
+
+### Restrict by subscription status
+This can be used to scrape for example messages from expired accounts
+
+```
+ofscraper --sub-status expired --posts messages --username ALLf
+```
+
+### Restrict by renewal status
+You can use this option to scrape only accounts that will expire
+
+```
+ofscraper  --renewal disabled --username ALL
+```
+
+### Combining filters
+A common way to use filters might be to only scrape accounts that are set to expire
+
+```
+ofscraper  --account-type paid --sub-status active --renewal expired --username ALL
+```
+
+Alternatively maybe only free accounts with active subscriptions
+
+```
+ofscraper  --account-type free --sub-status active --username ALL
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Selecting Posts
 
@@ -68,45 +123,7 @@ You need to pick at least one scraping method for daemon mode to work
 The script will run at minimum every 10 minutes.
 If it takes longer then 10 minutes to finish. Then the next run will start as soon as the last run finishes
 
-# Filtering username list
 
-## Version >2.1
---username now has preference over any filters
-The result is that only the --usernames selected will be used
-The only exception is ALL which can be filtered 
-
-## Restrict by account type
-
-This will restrict the program to only interact with free accounts
-```
- ofscraper --account-type free --username ALL
-```
-
-## Restrict by subscription status
-This can be used to scrape for example messages from expired accounts
-
-```
-ofscraper --sub-status expired --posts messages --username ALLf
-```
-
-## Restrict by renewal status
-You can use this option to scrape only accounts that will expire
-
-```
-ofscraper  --renewal disabled --username ALL
-```
-
-## Combining filters
-A common way to use filters might be to only scrape accounts that are set to expire
-
-```
-ofscraper  --account-type paid --sub-status active --renewal expired --username ALL
-```
-
-Alternatively maybe only free accounts with active subscriptions
-
-```
-ofscraper  --account-type free --sub-status active --username ALL
 ```
 
 
