@@ -70,6 +70,7 @@ multiple calls
 Duplicates will be removed
 
 ## Options
+- profile
 - hightlights
 - timeline
 - archived
