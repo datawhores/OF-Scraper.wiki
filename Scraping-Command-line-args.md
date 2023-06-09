@@ -190,6 +190,7 @@ ofscraper --user-first
 ofscraper --config folder or file
 ```
 A config folder is always required in the end
+
 The only difference is that if a file is given for this arg, then the parent folder will be the config folder.
 
 If two configs are in the same folder they can share information
