@@ -53,6 +53,11 @@ Alternatively maybe only free accounts with active subscriptions
 ```
 ofscraper  --account-type free --sub-status active --username ALL
 ```
+## Exclude specific models
+Note this takes preference over --username 
+```
+ofscraper --excluded-username username
+```
 # Selecting Posts
 
 ## By post type
@@ -179,6 +184,20 @@ This means waiting longer for downloads to start, but this can be useful in cert
 ```
 ofscraper --user-first
 ```
+
+## multiple configs
+```
+ofscraper --config folder or file
+```
+A config folder is always required in the end
+The only difference is that if a file is given for this arg, then the parent folder will be the config folder.
+
+If two configs are in the same folder they can share information
+1. Profiles
+2. Logging
+3. Cache
+
+
 
 # output options
 see: https://github.com/datawhores/ofscraper/wiki/Controlling-Output-Level
