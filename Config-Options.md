@@ -22,8 +22,8 @@
         ],
         "threads": 8,
         "code-execution": false,
-        "mp4decrypt": "/home/john/.config/ofscraper/bin/mp4decrypt",
-        "ffmpeg": "/home/john/.config/ofscraper/bin/ffmpeg",
+        "mp4decrypt": "/root/.config/ofscraper/bin/mp4decrypt",
+        "ffmpeg": "/root/.config/ofscraper/bin/ffmpeg",
         "discord": "",
         "responsetype": {
             "timeline": "posts",
