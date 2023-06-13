@@ -126,6 +126,12 @@ skip all timed post
 ofscraper --skip-timed
 ```
 
+## Filtering by text content
+Note this can accept regex, but most likely you will have to quote the string as a way to escape the input
+
+```
+ofscraper --filter 
+```
 
 
 # Liking/Unliking content
