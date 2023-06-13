@@ -91,6 +91,39 @@ Should contain usernames line separated
 
 
 
+## story check mode
+
+Scrapes story/highlights via username
+Note: stories are temporary
+
+1. you must add the --username or --file argument
+2. You can combine the previous args
+3. --username can be split by comma or passed multiple times
+4. --file can only be passed once, and does not spit string will be interpreted as single username
+
+
+## Examples
+``
+ofscraper story_check --username username,username
+``
+
+``
+ofscraper story_check --url username --url username
+``
+
+``
+ofscraper story_check --file file
+``
+
+``
+ofscraper story_check --file file --username username
+``
+
+## File
+Should contain usernames line separated
+
+
+
 # Getting latest content
 
 For each of these modes information for each model is cached for 24 hours.
