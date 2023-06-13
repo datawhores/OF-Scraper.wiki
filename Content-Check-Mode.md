@@ -1,3 +1,43 @@
+# What is this 
+scrapes onlyfans.com and parses the database to display information about content through a generated table
+Each individual media is given it own row within the table
+
+This includes
+* price of content
+* whether a media is detected as double purchased
+* If the media is unlocked
+* The post that a media is connected 
+* Date the media was posted
+* text included with the media
+
+
+# Sorting the table
+Click the column labels on the top
+![image](https://github.com/datawhores/OF-Scraper/assets/67020411/14ca5b89-c9c1-44bc-936e-db4683f81823)
+
+
+* First click will be desc
+* second click will be asc
+* Alternates after
+
+# Filtering the table
+![image](https://github.com/datawhores/OF-Scraper/assets/67020411/7aba01b5-e768-43aa-ba98-6d85aca4e37e)
+
+The form on top holds all the filters
+clicking on submit will filter the form 
+
+## Example filter by all content with the text dog
+
+![image](https://github.com/datawhores/OF-Scraper/assets/67020411/6f03fbe1-2ad9-4296-9b95-7a4cad874e36)
+
+## Additional info about text filter
+
+The test filter is case insensitive if all letters are undercase
+If any letter is upper case then the search will be conducted as case sensitive
+
+
+
+
 These modes display a image based on the API, and information from the internal databases
 
 ![](https://github.com/datawhores/OF-Scraper/blob/0c072a6254d97d0e216e266e37250bd95793bfad/media/dp.png)
