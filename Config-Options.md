@@ -178,8 +178,11 @@ You need to add the url, and pass the --discord argument when running the script
 # threads
 
 Number of threads to use for downloading
+
+```
 min=1
 max=10
+```
 
 #
 code-execution
