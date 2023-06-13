@@ -64,6 +64,49 @@ Note this takes preference over --username including --username ALL
 ```
 ofscraper --excluded-username username
 ```
+
+## Sorting username list
+Default is by name in asc order
+
+### sort by account expiring date
+```
+ofscraper --sort expiring
+
+```
+
+### sort by account subscribed date
+```
+ofscraper --sort subscribed
+
+```
+
+### sort by account name
+```
+ofscraper --sort name
+
+```
+
+### sort by account price
+If price can not be found that is zero
+
+Price is current subscription price or lowest promo price return from API or normal membership price
+```
+ofscraper --sort price
+
+```
+
+## desc option
+Normal sort will be asc
+
+This changes the sort to be desc
+
+
+```
+ofscraper --sort price --desc
+
+```
+
+
 # Selecting Posts
 
 ## By post type
