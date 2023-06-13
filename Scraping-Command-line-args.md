@@ -87,9 +87,12 @@ ofscraper --sort name
 ```
 
 ### sort by account price
-If price can not be found that is zero
 
-Price is current subscription price or lowest promo price return from API or normal membership price
+* Price is current subscription price 
+* if that can not be found lowest promo price return from API 
+* if that is not available normal membership price 
+* if that is not found zero
+
 ```
 ofscraper --sort price
 
