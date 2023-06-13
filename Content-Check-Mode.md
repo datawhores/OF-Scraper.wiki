@@ -2,6 +2,9 @@
 scrapes onlyfans.com and parses the database to display information about content through a generated table
 Each individual media is given it own row within the table
 
+
+[](https://github.com/datawhores/OF-Scraper/blob/0c072a6254d97d0e216e266e37250bd95793bfad/media/dp.png)
+
 This includes
 * price of content
 * whether a media is detected as double purchased
@@ -9,6 +12,10 @@ This includes
 * The post that a media is connected 
 * Date the media was posted
 * text included with the media
+
+It uses cache to speed things up
+
+Also now the cache is created as you scrape. So if you scape at least once a day you should be able to quickly see somewhat up to date information without having to wait for onlyfans to provide the information 
 
 
 # Sorting the table
@@ -35,16 +42,6 @@ clicking on submit will filter the form
 The test filter is case insensitive if all letters are undercase
 If any letter is upper case then the search will be conducted as case sensitive
 
-
-
-
-These modes display a image based on the API, and information from the internal databases
-
-![](https://github.com/datawhores/OF-Scraper/blob/0c072a6254d97d0e216e266e37250bd95793bfad/media/dp.png)
-
-It uses cache to speed things up
-
-Also now the cache is created as you scrape. So if you scape at least once a day you should be able to quickly see somewhat up to date information without having to wait for onlyfans to provide the information 
 
 # Args
 
