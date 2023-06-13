@@ -1,3 +1,8 @@
+# Using prompt menu
+This will allow you to select args through the prompt menu
+```
+ofscraper
+```
 # Model Selection
 
 ## Selecting from Commandline
