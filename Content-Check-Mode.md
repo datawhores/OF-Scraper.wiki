@@ -38,9 +38,21 @@ clicking on submit will filter the form
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/6f03fbe1-2ad9-4296-9b95-7a4cad874e36)
 
 ## Additional info about text filter
+Search uses python regex
 
-The test filter is case insensitive if all letters are undercase
-If any letter is upper case then the search will be conducted as case sensitive
+### Searching case-senstive
+
+Upper case trigger a case-senstive search
+```
+Dog
+```
+
+### Searching for full string match
+This will trigger the search to match text that are exactly dog, and not text containing dog within them
+
+![image](https://github.com/datawhores/OF-Scraper/assets/67020411/010b2d9a-a841-4b96-85c2-220a1fbecafc)
+
+
 
 
 # Args
