@@ -33,6 +33,29 @@ Click the column labels on the top
 The form on top holds all the filters
 clicking on submit will filter the form 
 
+## Adding filter from table
+Click on a ceil like the one containing the word videos
+If you enter the end key the table will filter to rows matching that ceils value
+
+![image](https://github.com/datawhores/OF-Scraper/assets/67020411/b7b3a85e-3427-423d-baae-12f42c3d1ff7)
+
+In this case only ceils matching videos will appear
+
+![image](https://github.com/datawhores/OF-Scraper/assets/67020411/11911f08-2e0c-4759-b033-1fcaf40a5e6f)
+
+Additionally the forum will also update
+
+This process stacks until you press reset
+
+## Reset the table
+
+Click the reset button.
+
+Note: the current table information is saved to memory, so new information won't be retrieved until you restart the program
+
+
+
+
 ## Example filter by all content with the text dog
 
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/6f03fbe1-2ad9-4296-9b95-7a4cad874e36)
