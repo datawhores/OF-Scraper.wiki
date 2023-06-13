@@ -38,11 +38,11 @@ clicking on submit will filter the form
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/6f03fbe1-2ad9-4296-9b95-7a4cad874e36)
 
 ## Additional info about text filter
-Search uses python regex
+Searches uses python regex
 
 ### Searching case-senstive
 
-Upper case trigger a case-senstive search
+Upper case trigger a case-sensitive search
 ```
 Dog
 ```
