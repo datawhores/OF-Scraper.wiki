@@ -60,7 +60,7 @@ Alternatively maybe only free accounts with active subscriptions
 ofscraper  --account-type free --sub-status active --username ALL
 ```
 ## Exclude specific models
-Note this takes preference over --username 
+Note this takes preference over --username including --username ALL
 ```
 ofscraper --excluded-username username
 ```
@@ -195,14 +195,36 @@ ofscraper --user-first
 ```
 ofscraper --config folder or file
 ```
-A config folder is always required in the end
+This arg will try to parse whether the argument is a folder or file
 
-The only difference is that if a file is given for this arg, then the parent folder will be the config folder.
+There are two parts
 
-If two configs are in the same folder they can share information
-1. Profiles
-2. Logging
-3. Cache
+config file: File that holds the config information
+config folder: Folder where config file recedes also has additional information like the file cache
+
+1. Path is a current file
+* config file path will be argument passed
+* config folder will be the parent of the config file
+
+2. Path does not exist, but the parent path exists as a directory
+* config file will be generated using defaults
+* config folder will be the parent path of the config folder
+
+3. Path does not exist and parent path does not exists
+The parent path must not be a file else the program will crash
+
+* config file will be generated using defaults
+* config folder will be the path given, and will be created on run
+
+## Shared information
+
+Two configs within the same folder can share
+
+* Profiles
+* log files
+* cache
+* authorization 
+
 
 
 
