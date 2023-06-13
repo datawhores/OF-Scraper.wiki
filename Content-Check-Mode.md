@@ -126,7 +126,7 @@ Should contain usernames line separated
 
 
 
-# Getting latest content
+## Getting latest content
 
 For each of these modes information for each model is cached for 24 hours.
 add the --force argument to any of the modes to retrieve the latest content
