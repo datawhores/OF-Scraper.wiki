@@ -1,5 +1,6 @@
-# Using prompt menu
-This will allow you to select args through the prompt menu
+# Basic Run
+
+This will allow you to select args through the prompt menus
 ```
 ofscraper
 ```
