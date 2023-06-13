@@ -6,7 +6,9 @@ It uses cache to speed things up
 
 Also now the cache is created as you scrape. So if you scape at least once a day you should be able to quickly see somewhat up to date information without having to wait for onlyfans to provide the information 
 
-# Post Check Mode
+# Args
+
+## Post Check Mode
 
 This is for checking posts on the main timeline or paid content via the post url
 1. you must add the --url or --file argument
@@ -15,7 +17,7 @@ This is for checking posts on the main timeline or paid content via the post url
 4. --file can only be passed once, and does not spit string will be interpreted as single url
 
 
-## Examples
+### Examples
 ``
 ofscraper post_check --url url,url,url
 ``
@@ -32,29 +34,29 @@ ofscraper post_check --file file
 ofscraper post_check --file file --url url
 ``
 
-## File
+### File
 Should contain accepted urls line separated
 
 
-## Accepted urls
+### Accepted urls
 
 ```
 https://onlyfans.com/model -> model main page
 https://onlyfans.com/1113331313/model -> post page
 ```
 
-# Msg_check mode
+## Msg_check mode
 To not repeat message check mode is the same as post_check the only difference is the type of posts accepted
 
 Since there is no way to link to a specific post if cache is expired then all messages must be scrape
 
-## Examples
+### Examples
 Again all the previous examples will work
 
 ``
 ofscraper msg_check --url url,url,url
 ``
-## Accepted url
+### Accepted url
 ```
 https://onlyfans.com/my/chats/chat/11131313/
 ```
@@ -69,7 +71,7 @@ Scrapes paid content via username
 4. --file can only be passed once, and does not spit string will be interpreted as single username
 
 
-## Examples
+### Examples
 ``
 ofscraper paid_check --username username,username
 ``
@@ -86,7 +88,7 @@ ofscraper paid_check --file file
 ofscraper paid_check --file file --username username
 ``
 
-## File
+### File
 Should contain usernames line separated
 
 
@@ -102,7 +104,7 @@ Note: stories are temporary
 4. --file can only be passed once, and does not spit string will be interpreted as single username
 
 
-## Examples
+### Examples
 ``
 ofscraper story_check --username username,username
 ``
@@ -119,7 +121,7 @@ ofscraper story_check --file file
 ofscraper story_check --file file --username username
 ``
 
-## File
+### File
 Should contain usernames line separated
 
 
