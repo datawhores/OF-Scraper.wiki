@@ -128,7 +128,7 @@ ofscraper --skip-timed
 
 ## Filtering by text content
 Note this can accept regex, but most likely you will have to quote the string as a way to escape the input
-
+Capital Letter will trigger a case sensitive search
 ```
 ofscraper --filter 
 ```
