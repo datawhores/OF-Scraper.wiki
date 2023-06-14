@@ -53,7 +53,59 @@ Click the reset button.
 
 Note: the current table information is saved to memory, so new information won't be retrieved until you restart the program
 
+## Table Columns
 
+```
+Username = model username
+```
+
+```
+Downloaded = is the media marked by the db as downloaded
+```
+
+```
+Unlocked = Whether the post tied to the media is unlocked
+```
+
+```
+Times Detected = The greater of how many times the media id is in the db vs how many times the api returns the same media id from different posts
+```
+
+```
+Length = This is the length of videos/audio,N/A ==0 for pictures
+```
+
+```
+Mediatype = type of media
+```
+
+```
+Post date = Date the post was created/updated
+```
+
+```
+Post Media Count = Number of media in the original post
+```
+
+```
+Responsetype = Which api the media was retrieved from
+```
+
+```
+Price = Where the price of the post the media is tied to
+```
+
+```
+Post ID = id for the post the media is tied
+```
+
+```
+Media ID = id for the media
+```
+
+```
+Text = Text that came with the post
+```
 
 
 ## Example filter by all content with the text dog
