@@ -68,7 +68,8 @@ Unlocked = Whether the post tied to the media is unlocked
 ```
 
 ```
-Times Detected = The greater of how many times the media id is in the db vs how many times the api returns the same media id from different posts
+Times Detected = The greater of how many times the media id is in the db 
+vs how many times the API returns the same media id from different posts
 ```
 
 ```
@@ -88,7 +89,7 @@ Post Media Count = Number of media in the original post
 ```
 
 ```
-Responsetype = Which api the media was retrieved from
+Responsetype = Which API the media was retrieved from
 ```
 
 ```
