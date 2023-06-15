@@ -76,7 +76,8 @@ vs how many times the API returns the same media id from different posts
 ```
 
 ```
-Length = This is the length of videos/audio,N/A ==0 for pictures
+Length = This is the length of videos/audio
+N/A ==0 for pictures
 ```
 
 ```
