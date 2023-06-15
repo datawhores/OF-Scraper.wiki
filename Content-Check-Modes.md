@@ -21,8 +21,8 @@ Table includes lots of information including
 
 It uses cache to speed things up
 
-Cache is created with the normal scraper, and last for a day before the program get's new data
-You can also use --force to retrive the latest data
+Cache is created with the normal scraper or when you run one content check mode, and lasts for a day before the program get's new data
+You can also use --force to retrieve the latest data
 
 
 
