@@ -8,17 +8,22 @@ The table is searchable/can be filtered
 
 [](https://github.com/datawhores/OF-Scraper/blob/0c072a6254d97d0e216e266e37250bd95793bfad/media/dp.png)
 
-This includes
+Table includes lots of information including
+
+
 * price of content
 * whether a media is detected as double purchased
 * If the media is unlocked
 * The post that a media is connected 
 * Date the media was posted
 * text included with the media
+* Length of media
 
 It uses cache to speed things up
 
-Also now the cache is created as you scrape. So if you scape at least once a day you should be able to quickly see somewhat up to date information without having to wait for onlyfans to provide the information 
+Cache is created with the normal scraper, and last for a day before the program get's new data
+You can also use --force to retrive the latest data
+
 
 
 # Sorting the table
