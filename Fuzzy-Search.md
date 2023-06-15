@@ -28,7 +28,7 @@ This will allow you to change the filters that control which models appear on th
 
 and the order they are sorted in
 ```
-Ctrl-z 
+ctrl-z 
 ```
 
 
