@@ -282,7 +282,7 @@ The parent path must not be a file else the program will crash
 * config file will be generated using defaults
 * config folder will be the path given, and will be created on run
 
-## Shared information
+### Shared information
 
 Two configs within the same folder can share
 
@@ -290,6 +290,14 @@ Two configs within the same folder can share
 * log files
 * cache
 * authorization 
+
+## no cache
+
+skips cache when retrieving post
+
+```
+ofscraper --no-cache
+```
 
 
 
