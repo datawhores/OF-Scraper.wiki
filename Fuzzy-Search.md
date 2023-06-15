@@ -22,8 +22,18 @@ pageDown+right
 ```
  shift+Right
 ```
+# Sorting/Filtering List
 
-# Filtering List
+This will allow you to change the filters that control which models appear on the list
+
+and the order they are sorted in
+```
+Ctrl-z 
+```
+
+
+
+# Searching the list
 
 This is as easy as typing for example
 
