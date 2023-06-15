@@ -179,6 +179,20 @@ Capital Letter will trigger a case sensitive search
 ofscraper --filter 
 ```
 
+## Search entire paid page
+
+This option is meant for handle situations where for example a model account has been deleted
+
+```
+ofscraper --scrape-paid
+```
+
+If you want to skip the other prompts and only scrape the paid page 
+
+```
+ofscraper --scrape-paid --post None
+```
+
 
 # Liking/Unliking content
 ```
