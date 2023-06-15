@@ -37,12 +37,12 @@ The form on top holds all the filters
 clicking on submit will filter the form 
 
 ## Adding filter from table
-Click on a ceil like the one containing the word videos
-If you enter the end key the table will filter to rows matching that ceils value
+Click on a cell like the one containing the word videos
+If you enter the end key the table will filter to rows matching that cell value
 
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/b7b3a85e-3427-423d-baae-12f42c3d1ff7)
 
-In this case only ceils matching videos will appear
+In this case only cell matching videos will appear
 
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/11911f08-2e0c-4759-b033-1fcaf40a5e6f)
 
@@ -187,6 +187,11 @@ ofscraper msg_check --url url,url,url
 ### Accepted url
 ```
 https://onlyfans.com/my/chats/chat/11131313/
+```
+
+you can also pass a url which is just a model username
+```
+modela
 ```
 
 ## paid_check mode
