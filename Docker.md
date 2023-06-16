@@ -13,6 +13,10 @@ Docker Run
 ```
 docker run  -it --rm --name=ofscraper -v anypath:/root/ofscraper/.config/ ghcr.io/datawhores/ofscraper:main {args}
 ```
+
+Images
+https://hub.docker.com/repository/docker/datawhores/
+https://github.com/datawhores/OF-Scraper/pkgs/container/of-scraper/
  
 
 
