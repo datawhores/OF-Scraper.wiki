@@ -1,3 +1,19 @@
+# Table of contents
+
+- [Basic Run](#basic-run)
+- [Model Selection](#model-selection)
+  - [Selecting from Commandline](#selecting-from-commandline)
+  - [Filtering username list](#filtering-username-list)
+  - [Exclude specific models](#exclude-specific-models)
+  - [Sorting username list](#sorting-username-list)
+  - [desc option](#desc-option)
+- [Selecting Posts](#selecting-posts)
+  - [By post type](#by-post-type)
+  - [Options](#options)
+  - [Bypass dupe check](#bypass-dupe-check)
+  - [Filter Post by Date](#filter-post-by-date)
+
+
 # Basic Run
 
 This will allow you to select args through the prompt menus
