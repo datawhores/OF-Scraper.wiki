@@ -1,5 +1,5 @@
 
-The is a suite of different test availible in the repo
+There is a suite of different test available in the repo
 
 # Install
 Test have their own requirements and can be install with 
