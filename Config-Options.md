@@ -1,5 +1,4 @@
 # Table-of-contents
-
 - [Example Config](#example-config)
   * [main_profile](#main_profile)
 - [save_location](#save_location)
@@ -8,6 +7,7 @@
 - [filter](#filter)
 - [file_size_limit](#file_size_limit)
 - [metadata](#metadata)
+  * [Migrating](#migrating)
 - [mp4decrypt](#mp4decrypt)
 - [ffmpeg](#ffmpeg)
 - [textlength](#textlength)
