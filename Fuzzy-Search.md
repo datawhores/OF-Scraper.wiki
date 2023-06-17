@@ -1,3 +1,10 @@
+# Table-of-contents
+- [Selecting a model](#selecting-a-model)
+- [Sorting/Filtering List](#sortingfiltering-list)
+- [Searching the list](#searching-the-list)
+  * [How does filtering effect my currectly select models?](#how-does-filtering-effect-my-currectly-select-models)
+  * [Unselecting](#unselecting)
+
 ofscraper uses fuzzy search to make managing which models are selected easier
 
 This is an approximation search that attempts to find good matches for the string you enter
