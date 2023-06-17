@@ -1,4 +1,23 @@
+# Table-of-contents
+
+- [What is this ](#what-is-this)
+- [Sorting the table](#sorting-the-table)
+- [Filtering the table](#filtering-the-table)
+  * [Adding filter from table](#adding-filter-from-table)
+  * [Reset the table](#reset-the-table)
+  * [Table Columns](#table-columns)
+  * [Example filter by all content with the text dog](#example-filter-by-all-content-with-the-text-dog)
+  * [Additional info about text filter](#additional-info-about-text-filter)
+- [Args](#args)
+  * [Post Check Mode](#post-check-mode)
+  * [Msg_check mode](#msg_check-mode)
+  * [paid_check mode](#paid_check-mode)
+  * [story check mode](#story-check-mode)
+  * [Getting latest content](#getting-latest-content)
+
+
 # What is this 
+
 scrapes onlyfans.com and parses the database to display information about content through a generated table
 
 Each individual media is given it own row within the table
