@@ -1,17 +1,32 @@
-# Table of contents
 
 - [Basic Run](#basic-run)
 - [Model Selection](#model-selection)
-  - [Selecting from Commandline](#selecting-from-commandline)
-  - [Filtering username list](#filtering-username-list)
-  - [Exclude specific models](#exclude-specific-models)
-  - [Sorting username list](#sorting-username-list)
-  - [desc option](#desc-option)
+  * [Selecting from Commandline](#selecting-from-commandline)
+  * [Filtering username list](#filtering-username-list)
+  * [Exclude specific models](#exclude-specific-models)
+  * [Sorting username list](#sorting-username-list)
+  * [desc option](#desc-option)
 - [Selecting Posts](#selecting-posts)
-  - [By post type](#by-post-type)
-  - [Options](#options)
-  - [Bypass dupe check](#bypass-dupe-check)
-  - [Filter Post by Date](#filter-post-by-date)
+  * [By post type](#by-post-type)
+  * [Options](#options)
+  * [Bypass dupe check](#bypass-dupe-check)
+  * [Filter Post by Date](#filter-post-by-date)
+  * [Filtering Timed Post](#filtering-timed-post)
+  * [Filtering by text content](#filtering-by-text-content)
+  * [Search entire paid page](#search-entire-paid-page)
+- [Liking/Unliking content](#likingunliking-content)
+- [Performing multiple actions](#performing-multiple-actions)
+- [Running command in the background](#running-command-in-the-background)
+- [Modifications to  Filename](#modifications-to-filename)
+  * [Toggle letter count for textlength](#toggle-letter-count-for-textlength)
+  * [Skip truncation](#skip-truncation)
+- [Advanced Args](#advanced-args)
+  * [--users-first](#-users-first)
+  * [multiple configs](#multiple-configs)
+  * [no cache](#no-cache)
+- [output options](#output-options)
+
+<!-- TOC end -->
 
 
 # Basic Run
