@@ -2,7 +2,7 @@
 - [Selecting a model](#selecting-a-model)
 - [Sorting/Filtering List](#sortingfiltering-list)
 - [Searching the list](#searching-the-list)
-  * [How does filtering effect my currectly select models?](#how-does-filtering-effect-my-currectly-select-models)
+  * [How does searching effect my currectly select models?](#how-does-searching-effect-my-currectly-select-models)
   * [Unselecting](#unselecting)
 
 ofscraper uses fuzzy search to make managing which models are selected easier
@@ -54,7 +54,7 @@ The result is only 1 appears here
 
 ![image](https://user-images.githubusercontent.com/67020411/230736203-c7e433f9-30a9-4c35-8615-8046b3d7d001.png)
 
-## How does filtering effect my currectly select models?
+## How does searching effect my currectly select models?
 
 It doesn't it only effects which models appear in the list for example
 
