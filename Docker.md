@@ -22,9 +22,11 @@ https://github.com/datawhores/OF-Scraper/pkgs/container/of-scraper/
 
 | Syntax                                                                      | Example                                                       |  What it is  |     
 |:-------------------------------------------------------------------------|:-------------------------------------------------------------|----------------------
+| latest                                          |  latest                                       | latest stable release 
+
 | branch-commitshort                                           |  main-9e54ed3                                         | container for specific commit
 | branch                                                                |  main                                                        | lastest commits for a specific branch|   
-| version number                                                              |  2.4.3                                                       | synced with github release/pypi |                                                                                                                                                                
+| version number                                                              |  2.4.3                                                       | specific stable release|                                                                                                                                                                
  
 
 
