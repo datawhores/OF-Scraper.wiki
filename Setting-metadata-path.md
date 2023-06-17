@@ -1,3 +1,10 @@
+# Table-of-contents
+- [Config File Location](#config-file-location)
+  * [Windows](#windows)
+  * [Linux](#linux)
+- [Changing metadata location](#changing-metadata-location)
+
+
 You can change the default metadata or where the script looks for database files in config.json
 
 Using your old metadata files from DigitalCriminals script allows for them to be used for dupe check right away
