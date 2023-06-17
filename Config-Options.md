@@ -1,4 +1,5 @@
 # Table-of-contents
+
 - [Example Config](#example-config)
   * [main_profile](#main_profile)
 - [save_location](#save_location)
@@ -7,7 +8,7 @@
 - [filter](#filter)
 - [file_size_limit](#file_size_limit)
 - [metadata](#metadata)
-  * [Migrating From Digitalcriminals' Script](#migrating From Digitalcriminals' Scrip)
+  * [Migrating From Digitalcriminals' Script](#migrating-from-digitalcriminals-script)
 - [mp4decrypt](#mp4decrypt)
 - [ffmpeg](#ffmpeg)
 - [textlength](#textlength)
