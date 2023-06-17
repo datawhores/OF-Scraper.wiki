@@ -1,5 +1,16 @@
 You can edit the save path of files by editing the config file
+# Table-of-contents
 
+- [Config File Location](#config-file-location)
+  * [Windows](#windows)
+  * [Linux](#linux)
+- [Editing Save path](#editing-save-path)
+  * [save_location](#save_location)
+  * [dir_path](#dir_path)
+  * [Filename](#filename)
+  * [date (optional)](#date-optional)
+  * [textlength](#textlength)
+- [Remapping Responsetype](#remapping-responsetype)
 
 # Config File Location
 
