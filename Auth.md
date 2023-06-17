@@ -1,3 +1,9 @@
+- [General](#general)
+  * [Cookie Helper](#cookie-helper)
+  * [Browser Extraction](#browser-extraction)
+- [Manual](#manual)
+
+
 # General
 
 You have numerous options for how you want to retrieve auth information.
