@@ -7,4 +7,4 @@ poetry install --with testing
 
 # Running
 
-then you can run the test with pytest from the cloned repo
+then you can run the test suite with pytest from the cloned repo
