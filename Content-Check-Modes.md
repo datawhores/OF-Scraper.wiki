@@ -12,7 +12,7 @@ Table includes lots of information including
 
 
 * price of content
-* whether a media is detected as double purchased
+* Will try to show if media is in your library based on media id
 * If the media is unlocked
 * The post that a media is connected 
 * Date the media was posted
