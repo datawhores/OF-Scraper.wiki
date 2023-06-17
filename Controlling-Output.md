@@ -1,3 +1,11 @@
+# Table-of-contents
+
+- [Output Streams](#output-streams)
+  * [Discord](#discord)
+  * [Output](#output)
+  * [Log](#log)
+- [Output LEVEL](#output-level)
+
 # Output Streams
 
 ## Discord
