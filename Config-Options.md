@@ -7,7 +7,7 @@
 - [filter](#filter)
 - [file_size_limit](#file_size_limit)
 - [metadata](#metadata)
-  * [Migrating](#migrating)
+  * [Migrating From Digitalcriminals' Script](#migrating From Digitalcriminals' Scrip)
 - [mp4decrypt](#mp4decrypt)
 - [ffmpeg](#ffmpeg)
 - [textlength](#textlength)
@@ -108,7 +108,7 @@ You can use these placeholders
 {profile} = current profile 
 
 ```
-## Migrating
+## Migrating From Digitalcriminals' Script
 for more details about switching from DigitialCriminal's script
 
 https://github.com/excludedBittern8/ofscraper/wiki/Migrating-from-DC-script
