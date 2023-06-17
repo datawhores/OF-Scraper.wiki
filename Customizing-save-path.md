@@ -30,6 +30,10 @@ or
 ```
 /root/.config/ofscaper/config.json
 ```
+
+This can also be changed with the 
+--config option
+
 where username is your login name
 
 # Editing Save path
