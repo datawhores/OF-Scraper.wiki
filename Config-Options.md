@@ -1,4 +1,21 @@
+# Table-of-contents
 
+- [Example Config](#example-config)
+  * [main_profile](#main_profile)
+- [save_location](#save_location)
+- [dir_format](#dir_format)
+- [file_format](#file_format)
+  * [filter](#filter)
+  * [file_size_limit](#file_size_limit)
+  * [metadata](#metadata)
+- [mp4decrypt](#mp4decrypt)
+- [ffmpeg](#ffmpeg)
+- [textlength](#textlength)
+- [space-replacer](#space-replacer)
+- [Responsetype](#responsetype)
+- [discord](#discord)
+- [threads](#threads)
+- [Config settings for save locations](#config-settings-for-save-locations)
 
 
 # Example Config
