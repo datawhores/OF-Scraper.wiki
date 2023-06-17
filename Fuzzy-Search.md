@@ -44,6 +44,8 @@ ctrl-z
 
 This is as easy as typing for example
 
+The result will be based on your account, and the filters that you have applied
+
 ![image](https://user-images.githubusercontent.com/67020411/230736225-1b24a4b3-d56f-4297-88bd-63e2d4815990.png)
 
 Typing 1 here filters out all other non-matching options
