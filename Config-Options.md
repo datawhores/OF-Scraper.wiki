@@ -78,21 +78,21 @@ format for directory
 format for files
 
 
-## filter
+# filter
 Controls which kind of content you want to download
 ```
 Options are Images,Audios,Videos case insensitive
 ```
 
 
-## file_size_limit
+# file_size_limit
 
 Controls the max file to download
 
 Note: This is in bytes
 
 
-## metadata
+# metadata
 Controls where metadata is saved 
 
 You can use these placeholders
@@ -108,7 +108,7 @@ You can use these placeholders
 {profile} = current profile 
 
 ```
-### Migrating
+## Migrating
 for more details about switching from DigitialCriminal's script
 
 https://github.com/excludedBittern8/ofscraper/wiki/Migrating-from-DC-script
