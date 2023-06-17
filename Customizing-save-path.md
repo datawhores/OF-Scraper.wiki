@@ -4,6 +4,7 @@ You can edit the save path of files by editing the config file
 - [Config File Location](#config-file-location)
   * [Windows](#windows)
   * [Linux](#linux)
+  * [Change config location](#change-config-location)
 - [Editing Save path](#editing-save-path)
   * [save_location](#save_location)
   * [dir_path](#dir_path)
@@ -30,11 +31,14 @@ or
 ```
 /root/.config/ofscaper/config.json
 ```
+where username is your login name
+
+
+## Change config location
 
 This can also be changed with the 
 --config option
 
-where username is your login name
 
 # Editing Save path
 ```  
