@@ -1,3 +1,10 @@
+# Table-of-contents
+
+- [Getting to the menu](#getting-to-the-menu)
+- [Edit Profile](#edit-profile)
+- [Edit config.json](#edit-configjson)
+- [Edit auth.json](#edit-authjson)
+
 # Getting to the menu
 
 ![image](https://user-images.githubusercontent.com/67020411/230734717-e85b02ee-2e66-467a-abe0-2f479c1e6671.png)
