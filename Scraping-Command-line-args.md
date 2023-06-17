@@ -256,6 +256,11 @@ You need to pick at least one scraping method for daemon mode to work
 The script will run at minimum every 10 minutes.
 If it takes longer then 10 minutes to finish. Then the next run will start as soon as the last run finishes
 
+Daemon mode will ask you to pick a username if the --username argument is not passed
+This only needs to be done once, and your settings are remember each time the daemon loops
+
+
+
 
 # Modifications to  Filename
 
