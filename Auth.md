@@ -1,7 +1,10 @@
+#table-of-contents
 - [General](#general)
   * [Cookie Helper](#cookie-helper)
   * [Browser Extraction](#browser-extraction)
 - [Manual](#manual)
+
+
 
 
 # General
