@@ -197,6 +197,32 @@ ofscraper --after date
 #### Valid Inputs
 ``` YYYY-MM-DD, YYYY-M-DD, YYYY-M-D, YYYY/MM/DD, YYYY/M/DD, YYYY/M/D, YYYY.MM.DD, YYYY.M.DD, YYYY.M.D, YYYYMMDD, YYYY-DDDD, YYYYDDDD, YYYY-MM, YYYY/MM, YYYY.MM, YYYY```
 
+### Dehumanize Strings
+
+We can convert certain strings into dates
+The general rules seem to be
+(number) (timeframe) (ago)
+
+#### timeframes
+- week
+- month
+- year
+- second
+
+You can also get more granularity by passing a comma 
+If you use one of the debuggers you can see the output in UTC
+
+```
+1 year ago, 1 month ago
+```
+
+
+
+
+
+
+
+
 ## Filtering Timed Post
 skip all timed post
 
