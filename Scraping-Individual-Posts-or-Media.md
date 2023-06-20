@@ -11,7 +11,7 @@
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/84a87986-36ef-4d75-a9d9-10d7b572419a)
 
 ```
-ofscraper manual --url link to post
+ofscraper manual --url copied_link
 ```
 
 Alternatively 
