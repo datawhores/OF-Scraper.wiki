@@ -17,8 +17,7 @@ ofscraper manual --url postid
 
 1. Click '...' and copy link to message
 
-![image](https://github.com/datawhores/OF-Scraper/assets/67020411/80ea0a36-defa-4446-bfd1-a68dac074861)
-
+![image](https://github.com/datawhores/OF-Scraper/assets/67020411/74cebb3f-c0e4-4cbb-b2f7-18b52e2a98a6)
 ```
 ofscraper manual --url copied_link
 ```
