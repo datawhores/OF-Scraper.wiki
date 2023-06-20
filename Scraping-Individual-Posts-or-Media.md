@@ -1,7 +1,7 @@
 # Table-of-contents
 
 - [Scraping content from timeline post](#scraping-content-from-timeline-post)
-- [Scraping content from paid post](#scraping-content-from-paid-post)
+- [Scraping content from Purchase Page](#scraping-content-from-purchase-page)
 - [Scraping Individual Media](#scraping-individual-media)
 
 # Scraping content from timeline post
@@ -20,7 +20,7 @@ Alternatively
 ofscraper manual --url postid
 ```
 
-# Scraping content from paid post
+# Scraping content from purchase page
 
 **1. Click '...' and copy link to message**
 
