@@ -62,7 +62,7 @@ clicking on submit will filter the form
 
 ## Adding filter from table
 Click on a cell like the one containing the word videos
-If you enter the end key the table will filter to rows matching that cell value
+If you enter ";" or "'" the table will filter to rows matching that cell value
 
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/b7b3a85e-3427-423d-baae-12f42c3d1ff7)
 
