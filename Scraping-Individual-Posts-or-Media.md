@@ -1,6 +1,6 @@
 # Scraping content from timeline post
 
-1. click '...' and then copy link to post
+## 1. click '...' and then copy link to post
 
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/84a87986-36ef-4d75-a9d9-10d7b572419a)
 
@@ -16,7 +16,7 @@ ofscraper manual --url postid
 
 # Scraping content from paid post
 
-1. Click '...' and copy link to message
+## 1. Click '...' and copy link to message
 
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/74cebb3f-c0e4-4cbb-b2f7-18b52e2a98a6)
 ```
@@ -25,16 +25,16 @@ ofscraper manual --url copied_link
 
 # Scraping Individual Media
 
-1. Run a content scraper mode
+## 1. Run a content scraper mode
 https://github.com/datawhores/OF-Scraper/wiki/Content-Check-Modes
 
-2. Click on the checkmark of the row you want to download
+## 2. Use  ";" or "'" t to toggle the checkmark of the row you want to download
 - Only unlocked media will have a checkmark 
-- checked media will have added in them
+- media marked for download will have 'added' in them
 
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/48e3badd-5502-480b-aeaa-04d58c769dd1)
 
-3. Click Send to OF-Scraper
+## 3. Click Send to OF-Scraper
 
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/585590c0-c8c7-46af-b530-15a4efc42757)
 
@@ -42,10 +42,11 @@ Downloads progress will be updated in console
 
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/9d0748b2-c036-4b7f-91c0-499b78a808e1)
 
-4. Finished Downloads will have the words download in them
+## 4. Finished Downloads will have the words download in them
 
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/7ae553c7-94d1-4a03-a44f-83fd056b80f9)
 
+You can redownload by using ";" or "'" to untoggle and then retoggle with the added value
 
 
 
