@@ -31,6 +31,15 @@ ofscraper manual --url copied_link
 
 # Scraping Individual Media
 
+## Statuses
+
+| Status | Meaning |
+| ------------- | ------------- |
+|added | content is ready to be added to queue  |
+| downloading | content is added to queue, and will be downloaded|
+| downloaded | content was downloaded and all post process were succesful|
+| failed | content was not downloaded and or post process failed|
+
 **1. Run a content scraper mode**
 https://github.com/datawhores/OF-Scraper/wiki/Content-Check-Modes
 
