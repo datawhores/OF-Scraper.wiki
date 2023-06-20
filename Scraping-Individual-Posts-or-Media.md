@@ -1,6 +1,7 @@
 # Scraping content from timeline post
 
 1. click '...' and then copy link to post
+
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/84a87986-36ef-4d75-a9d9-10d7b572419a)
 
 ```
