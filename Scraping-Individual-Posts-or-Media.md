@@ -36,7 +36,7 @@ https://github.com/datawhores/OF-Scraper/wiki/Content-Check-Modes
 
 ## 3. Click Send to OF-Scraper
 
-![image](https://github.com/datawhores/OF-Scraper/assets/67020411/585590c0-c8c7-46af-b530-15a4efc42757)
+![image](https://github.com/datawhores/OF-Scraper/assets/67020411/9727c122-73ea-4043-850a-4d4fe0ffbf33)
 
 Downloads progress will be updated in console
 
@@ -47,6 +47,9 @@ Downloads progress will be updated in console
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/7ae553c7-94d1-4a03-a44f-83fd056b80f9)
 
 You can redownload by using ";" or "'" to untoggle and then retoggle with the added value
+
+
+
 
 
 
