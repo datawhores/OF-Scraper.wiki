@@ -13,9 +13,8 @@ Alternatively
 ofscraper manual --url postid
 ```
 
-
 # Scraping content from paid post
-Similar Process as above
+
 1. Click '...' and copy link to message
 
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/80ea0a36-defa-4446-bfd1-a68dac074861)
