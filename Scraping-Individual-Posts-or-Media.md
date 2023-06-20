@@ -3,6 +3,8 @@
 - [Scraping content from timeline post](#scraping-content-from-timeline-post)
 - [Scraping content from Purchase Page](#scraping-content-from-purchase-page)
 - [Scraping Individual Media](#scraping-individual-media)
+  * [Good things to know](#good-things-to-know)
+
 
 # Scraping content from timeline post
 
@@ -31,14 +33,6 @@ ofscraper manual --url copied_link
 
 # Scraping Individual Media
 
-## Statuses
-
-| Status | Meaning |
-| ------------- | ------------- |
-|added | content is ready to be added to queue  |
-| downloading | content is added to queue, and will be downloaded|
-| downloaded | content was downloaded and all post process were succesful|
-| failed | content was not downloaded and or post process failed|
 
 **1. Run a content scraper mode**
 https://github.com/datawhores/OF-Scraper/wiki/Content-Check-Modes
@@ -63,6 +57,19 @@ Downloads progress will be updated in console
 
 You can redownload by using ";" or "'" to untoggle and then retoggle with the added value
 
+
+| Status | Meaning |
+| ------------- | ------------- |
+|added | content is ready to be added to queue  |
+| downloading | content is added to queue, and will be downloaded|
+| downloaded | content was downloaded and all post process were successful|
+| failed | content was not downloaded and or post process failed|
+
+## Good things to know
+* Downloads will not start right away as the program is set to poll the queue for new downloads every 10 seconds
+* There is no progress bar, so having debug mode might be good
+* You can click on the table and add more downloads right away, any value mark as downloading will be locked
+* Sorting and filtering should work as well
 
 
 
