@@ -29,9 +29,10 @@ ofscraper manual --url copied_link
 https://github.com/datawhores/OF-Scraper/wiki/Content-Check-Modes
 
 2. Click on the checkmark of the row you want to download
-- Only unlocked media will have a checkmark
+- Only unlocked media will have a checkmark 
+- checked media will have added in them
 
-![image](https://github.com/datawhores/OF-Scraper/assets/67020411/a6eb321f-46f3-4fbf-a897-e1c4fe264db7)
+![image](https://github.com/datawhores/OF-Scraper/assets/67020411/48e3badd-5502-480b-aeaa-04d58c769dd1)
 
 3. Click Send to OF-Scraper
 
@@ -40,6 +41,12 @@ https://github.com/datawhores/OF-Scraper/wiki/Content-Check-Modes
 Downloads progress will be updated in console
 
 ![image](https://github.com/datawhores/OF-Scraper/assets/67020411/9d0748b2-c036-4b7f-91c0-499b78a808e1)
+
+4. Finished Downloads will have the words download in them
+
+![image](https://github.com/datawhores/OF-Scraper/assets/67020411/7ae553c7-94d1-4a03-a44f-83fd056b80f9)
+
+
 
 
 
