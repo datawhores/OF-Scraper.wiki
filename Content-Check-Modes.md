@@ -197,17 +197,17 @@ Should contain accepted urls line separated
 
 ### Accepted urls
 
-*post page*
+**post page**
 ```
 https://onlyfans.com/1113331313/model
 ```
 
-*model page*
+**model page**
 ```
 https://onlyfans.com/model
 ```
 
-*model name*
+**model name**
 ```
 model
 ```
@@ -223,15 +223,25 @@ Again all the previous examples will work
 ``
 ofscraper msg_check --url url,url,url
 ``
-### Accepted url
+### Accepted urls
+```
+
+**chat page**
 ```
 https://onlyfans.com/my/chats/chat/11131313/
 ```
 
-you can also pass a url which is just a model username
+**model name**
 ```
-modela
+model
 ```
+**model number**
+
+```
+11131313
+```
+
+
 
 ## paid_check mode
 
