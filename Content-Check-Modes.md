@@ -197,9 +197,19 @@ Should contain accepted urls line separated
 
 ### Accepted urls
 
+*post page*
 ```
-https://onlyfans.com/model -> model main page
-https://onlyfans.com/1113331313/model -> post page
+https://onlyfans.com/1113331313/model
+```
+
+*model page*
+```
+https://onlyfans.com/model
+```
+
+*model name*
+```
+model
 ```
 
 ## Msg_check mode
