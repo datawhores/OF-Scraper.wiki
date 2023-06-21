@@ -15,10 +15,11 @@ docker run  -it --rm --name=ofscraper -v anypath:/root/ofscraper/.config/ ghcr.i
 ```
 
 # Images
-```
+
 https://hub.docker.com/r/datawhores/of-scraper
 https://github.com/datawhores/OF-Scraper/pkgs/container/of-scraper/
-```
+
+
 
 | Syntax                                                                      | Example                                                       |  What it is  |     
 |:-------------------------------------------------------------------------|:-------------------------------------------------------------|----------------------  
