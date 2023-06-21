@@ -11,7 +11,7 @@ autodownloader puts files in /root/.config/ofscraper/bin
 
 Docker Run
 ```
-docker run  -it --rm --name=ofscraper -v anypath:/root/ofscraper/.config/ ghcr.io/datawhores/ofscraper:main {args}
+docker run  -it --rm --name=ofscraper -v anypath:/root/ofscraper/.config/ ghcr.io/datawhores/of-scraper:main {args}
 ```
 
 # Images
