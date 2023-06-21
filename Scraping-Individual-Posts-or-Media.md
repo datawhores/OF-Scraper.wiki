@@ -30,6 +30,10 @@ ofscraper manual --url postid
 ```
 ofscraper manual --url copied_link
 ```
+# Advanced 
+
+More types of urls are accepted the best way to get a better understanding of this would be to look at manual.py at the get_info function
+
 
 # Scraping Individual Media
 
