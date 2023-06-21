@@ -83,6 +83,10 @@ Note: the current table information is saved to memory, so new information won't
 ## Table Columns
 
 ```
+Download Cart = A cart for sending downloads to a queue
+```
+
+```
 Username = model username
 ```
 
