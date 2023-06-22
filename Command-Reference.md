@@ -223,3 +223,48 @@ disable cache
 ```
 Default: False
 ```
+
+# post\_check
+
+Display a generated table of data with information about models post(s)
+Cache lasts for 24 hours
+## \ -u, --url
+
+```
+Scan posts via url
+```
+## \ -f, --file
+```
+Scan posts via file
+```
+## \ -fo, --force
+```
+force retrieval of new posts info from API
+```
+```
+Default: False
+```
+
+
+# msg\_check
+
+Display a generated table of data with information about models messages(s)
+Cache lasts for 24 hours
+## \ -u, --url
+
+```
+Scan messages via url
+```
+## \ -f, --file
+```
+Scan messages via file
+```
+## \ -fo, --force
+```
+force retrival of new posts info from API
+```
+```
+Default: False
+```
+
+
