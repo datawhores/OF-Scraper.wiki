@@ -16,8 +16,6 @@ Change location of config folder/file
 ```
 Change location of auth file
 ```
-
-# Main Program
 ## Logging
 
 Arguments for output controls
@@ -54,6 +52,9 @@ set console output log level
 ```
 Default: NORMAL
 ```
+
+# Main Program
+
 
 
 ## General Arguments for scraper
