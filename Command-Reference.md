@@ -271,7 +271,7 @@ Scan messages via file
 ```
 ## \ -fo, --force
 ```
-force retrieval of new posts info from API
+force retrieval of new messages info from API
 ```
 ```
 Default: False
