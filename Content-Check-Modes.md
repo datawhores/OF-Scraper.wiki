@@ -10,7 +10,7 @@
   * [Additional info about text filter](#additional-info-about-text-filter)
 - [Args](#args)
   * [post check mode](#post-check-mode)
-  * [msg check mode](#msg-check-mode)
+  * [message check mode](#message-check-mode)
   * [paid check mode](#paid-check-mode)
   * [story check mode](#story-check-mode)
   * [Getting latest content](#getting-latest-content)
@@ -229,7 +229,7 @@ Again all the previous examples will work
 ofscraper msg_check --url url,url,url
 ``
 ### Accepted urls
-```
+
 
 **chat page**
 ```
