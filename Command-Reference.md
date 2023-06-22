@@ -226,7 +226,9 @@ Default: False
 
 # post\_check
 
-Display a generated table of data with information about models post(s)
+Display a generated table of data with information about models post(s)Multiple urls can be passed via commandline or file
+
+
 Cache lasts for 24 hours
 
 Multiple urls can be passed via commandline or file
@@ -252,6 +254,7 @@ Default: False
 # msg\_check
 
 Display a generated table of data with information about models messages(s)
+
 Cache lasts for 24 hours
 
 Multiple urls can be passed via commandline or file
@@ -279,6 +282,7 @@ Display a generated table of data with information about content
 purchased from model
 
 Multiple usernames can be passed via commandline or file
+
 Cache lasts for 24 hours
 ## \ -u, --username
 
