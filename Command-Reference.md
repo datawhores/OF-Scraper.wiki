@@ -255,7 +255,7 @@ Default: False
 
 Display a generated table of data with information about models messages(s)
 
-Multiple urls can be passed via commandline or file
+Multiple urls can be passed via command line or file
 
 Cache lasts for 24 hours
 
@@ -271,7 +271,7 @@ Scan messages via file
 ```
 ## \ -fo, --force
 ```
-force retrival of new posts info from API
+force retrieval of new posts info from API
 ```
 ```
 Default: False
@@ -282,21 +282,46 @@ Default: False
 Display a generated table of data with information about content 
 purchased from model
 
+Multiple usernames can be passed via command line or file
+
+Cache lasts for 24 hours
+## \ -u, --username
+
+```
+Scan purchases via username
+```
+## \ -f, --file
+```
+Scan purchases via file
+```
+## \ -fo, --force
+```
+force retrieval of new posts info from API
+```
+```
+Default: False
+```
+
+# paid\_check
+
+Display a generated table of data with information about
+highlights and stories
+
 Multiple usernames can be passed via commandline or file
 
 Cache lasts for 24 hours
 ## \ -u, --username
 
 ```
-Scan messages via username
+Scan stories/highlights via username
 ```
 ## \ -f, --file
 ```
-Scan messages via file
+Scan stories/highlights via file
 ```
 ## \ -fo, --force
 ```
-force retrival of new posts info from API
+force retrieval of new posts info from API
 ```
 ```
 Default: False
