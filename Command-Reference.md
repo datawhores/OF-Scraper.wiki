@@ -1,4 +1,4 @@
-# Program Args
+# Main Program
 These commands will also work with the content_check subarguments
 
 ## \-v, --version
