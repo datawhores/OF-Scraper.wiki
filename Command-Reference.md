@@ -92,7 +92,8 @@ Default: False
 ```
 ## \ -o, --posts
 ```
-Possible choices: highlights,all,archived,messages,timeline,pinned,stories,purchased,profile,skip
+Possible choices: highlights,all,archived,messages,
+timeline,pinned,stories,purchased,profile,skip
 ```
 
 ```
