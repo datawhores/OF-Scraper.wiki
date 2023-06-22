@@ -17,8 +17,8 @@
   * [Search entire paid page](#search-entire-paid-page)
 - [Liking/Unliking content](#likingunliking-content)
 - [Performing multiple actions](#performing-multiple-actions)
-- [Running command in the background](#running-command-in-the-background)
 - [Bypass all prompts](#bypass-all-prompts)
+- [Running command in the background](#running-command-in-the-background)
 - [Modifications to  Filename](#modifications-to-filename)
   * [Toggle letter count for textlength](#toggle-letter-count-for-textlength)
   * [Skip truncation](#skip-truncation)
@@ -275,7 +275,7 @@ The command here will download all wall posts for selected model, and also like 
  ofscraper --posts all --action like
 ```
 
-# bypass all prompts
+# Bypass all prompts
 You need to pick at least one scraping method
 and username to bypass all prompts
 ```
