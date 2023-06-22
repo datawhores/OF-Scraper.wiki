@@ -167,17 +167,17 @@ Possible choices: active, expired
 Filter by whether or not your subscription has expired or not
 ```
 ## \ -be, --before
-```
+
 https://github.com/datawhores/OF-Scraper/wiki/Batch-Scraping-and-Bot-Actions#filter-post-by-date
-```
+
 ```
 Process post at or before the given date general synax is Month/Day/Year Works for like,unlike, and downloading posts
 ```
 
 ## \ -af, --after
-```
+
 https://github.com/datawhores/OF-Scraper/wiki/Batch-Scraping-and-Bot-Actions#filter-post-by-date
-```
+
 ```
 Process post at or after the given date Month/Day/Year nWorks for like,unlike, and downloading posts
 ```
