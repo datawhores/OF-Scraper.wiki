@@ -263,7 +263,7 @@ Scrapes paid content via username
 ofscraper paid_check --username username,username
 ```
 
-
+```
 ofscraper paid_check --url username --url username
 ```
 
@@ -271,9 +271,9 @@ ofscraper paid_check --url username --url username
 ofscraper paid_check --file file
 ```
 
-``
+```
 ofscraper paid_check --file file --username username
-``
+```
 
 ### File
 Should contain usernames line separated
