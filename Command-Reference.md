@@ -240,11 +240,11 @@ Scan posts via url
 ```
 ## \ -f, --file
 ```
-Scan posts via file
+Scan posts via file\nWith line separated URL(s)
 ```
 ## \ -fo, --force
 ```
-force retrieval of new posts info from API\nWith line separated URL(s)
+force retrieval of new posts info from API
 ```
 ```
 Default: False
@@ -267,11 +267,11 @@ Scan messages via url
 ```
 ## \ -f, --file
 ```
-Scan messages via file
+Scan messages via file\nWith line separated URL(s)
 ```
 ## \ -fo, --force
 ```
-force retrieval of new messages info from API\nWith line separated URL(s)
+force retrieval of new messages info from API
 ```
 ```
 Default: False
@@ -292,11 +292,11 @@ Scan purchases via username
 ```
 ## \ -f, --file
 ```
-Scan purchases via file
+Scan purchases via file\nWith line separated username(s)
 ```
 ## \ -fo, --force
 ```
-force retrieval of new posts info from API\nWith line separated usernames(s)
+force retrieval of new posts info from API
 ```
 ```
 Default: False
@@ -317,11 +317,11 @@ Scan stories/highlights via username
 ```
 ## \ -f, --file
 ```
-Scan stories/highlights via file
+Scan stories/highlights via file\nWith line separated username(s)
 ```
 ## \ -fo, --force
 ```
-force retrieval of new posts info from API\nWith line separated usernames(s)
+force retrieval of new posts info from API
 ```
 ```
 Default: False
