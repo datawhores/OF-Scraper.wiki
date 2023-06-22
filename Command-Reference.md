@@ -1,5 +1,4 @@
 # Global Args
-These commands will also work with the content_check subarguments
 
 ## \-v, --version
 ```
