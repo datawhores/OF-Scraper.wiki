@@ -123,7 +123,8 @@ skip promotional or tempory post
 ```
 ## \ -ft, --filter
 ```
-Filter post by provide regex Note if you include any uppercase characters the search will be case-sensitive
+Filter post by provide regex 
+Note if you include any uppercase characters the search will be case-sensitive
 ```
 ```
 Default: “.\*”
@@ -151,7 +152,8 @@ Filters out usernames based on selected parameters
 Possible choices: paid, free
 ```
 ```
-Filter Free or paid accounts paid and free correspond to your original price, and not the renewal price
+Filter Free or paid accounts paid and free correspond to your original price 
+and not the renewal price
 ```
 
 ## \ -rw, --renewal
