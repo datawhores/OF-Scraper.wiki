@@ -212,6 +212,11 @@ https://onlyfans.com/model
 model
 ```
 
+**model number**
+```
+model number
+```
+
 ## Message Check Mode
 To not repeat message check mode is the same as post_check the only difference is the type of posts accepted
 
