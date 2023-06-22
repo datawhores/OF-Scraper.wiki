@@ -1,14 +1,3 @@
-
-usage: OF\-Scraper \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[\-dc {OFF,STATS,LOW,NORMAL,DEBUG}\]
-                  \[\-p {PROMPT,STATS,LOW,NORMAL,DEBUG}\] \[\-cg CONFIG\] \[\-au AUTH\] \[\-h\] \[\-u USERNAME\]
-                  \[\-eu EXCLUDED\_USERNAME\] \[\-d DAEMON\] \[\-g\] \[\-e\] \[\-o POSTS\] \[\-c\] \[\-a {like,unlike}\] \[\-sk\] \[\-ft FILTER\]
-                  \[\-sp\] \[\-nc\] \[\-at {paid,free}\] \[\-rw {active,disabled}\] \[\-ss {active,expired}\] \[\-be BEFORE\] \[\-af AFTER\]
-                  \[\-st {Name,Subscribed,Expiring,Price}\] \[\-ds\] \[\-uf\]
-                  {post\_check,msg\_check,paid\_check,story\_check,manual} ...
-
-
-
-
 # General
 
 ## General Args
