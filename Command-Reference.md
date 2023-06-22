@@ -311,7 +311,7 @@ force retrieval of new posts info from API
 Default: False
 ```
 
-# paid_check
+# story_check
 
 Display a generated table of data with information about
 highlights and stories
