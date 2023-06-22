@@ -375,10 +375,12 @@ Manually download content via url or postid
 
 ## -f, --file
 ```
-File with line seperatated list of links/postid to download
+File with line separated list of 
+
+links/postid to download
 ```
 -u, --url
 ```
-pass links to download via url
+url(s) to download
 ```
 
