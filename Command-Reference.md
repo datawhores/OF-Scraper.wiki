@@ -63,6 +63,10 @@ Default: NORMAL
 
 # Main Program
 
+```
+ofscraper  [global args] [main program args]
+```
+
 
 
 ## General Arguments for scraper
@@ -83,7 +87,7 @@ Overdue runs will run as soon as previous run finishes
 ```
 ###  -g, --original
 ```
-don’t trunicate long paths
+don’t truncate long paths
 ```
 ```
 Default: False
@@ -235,11 +239,15 @@ Default: False
 
 # post_check
 
-Display a generated table of data with information about models post(s)Multiple urls can be passed via commandline or file
+Display a generated table of data with information about models post(s)
 
-Multiple urls can be passed via commandline or file
+Multiple URLs can be passed via command-line or file
 
 Cache lasts for 24 hours
+
+```
+ofscraper  [global args] [post_check args]
+```
 
 
 ##  -u, --url
@@ -249,7 +257,9 @@ Scan posts via url
 ```
 ##  -f, --file
 ```
-Scan posts via filenWith line separated URL(s)
+Scan posts via file
+
+With line separated URL(s)
 ```
 ##  -fo, --force
 ```
@@ -264,10 +274,13 @@ Default: False
 
 Display a generated table of data with information about models messages(s)
 
-Multiple urls can be passed via command line or file
+Multiple URLs can be passed via command line or file
 
 Cache lasts for 24 hours
 
+```
+ofscraper  [global args] [msg_check args]
+```
 
 ##  -u, --url
 
@@ -276,7 +289,9 @@ Scan messages via url
 ```
 ##  -f, --file
 ```
-Scan messages via filenWith line separated URL(s)
+Scan messages via file
+
+With line separated URL(s)
 ```
 ##  -fo, --force
 ```
@@ -294,6 +309,10 @@ purchased from model
 Multiple usernames can be passed via command line or file
 
 Cache lasts for 24 hours
+
+```
+ofscraper  [global args] [paid_check args]
+```
 ##  -u, --username
 
 ```
@@ -301,7 +320,9 @@ Scan purchases via username
 ```
 ##  -f, --file
 ```
-Scan purchases via filenWith line separated username(s)
+Scan purchases via file
+
+With line separated username(s)
 ```
 ##  -fo, --force
 ```
@@ -316,9 +337,14 @@ Default: False
 Display a generated table of data with information about
 highlights and stories
 
-Multiple usernames can be passed via commandline or file
+Multiple usernames can be passed via command-line or file
 
 Cache lasts for 24 hours
+
+```
+ofscraper  [global args] [story_check args]
+```
+
 ##  -u, --username
 
 ```
