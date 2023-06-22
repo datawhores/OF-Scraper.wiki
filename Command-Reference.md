@@ -1,3 +1,11 @@
+# Table-of-contents
+
+- [Global Args](#global-args)
+- [Main Program](#main-program)
+- [post_check](#post_check)
+- [msg_check](#msg_check)
+- [paid_check](#paid_check)
+- [paid_check](#paid_check-1)
 # Global Args
 
 ## v, --version
