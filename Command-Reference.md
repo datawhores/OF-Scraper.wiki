@@ -1,9 +1,7 @@
-# Program
-
-## Program Args
+# Program Args
 These commands will also work with the content_check subarguments
 
-### \-v, --version
+## \-v, --version
 ```
 show program’s version number and exit
 ```
@@ -11,19 +9,19 @@ show program’s version number and exit
 Default: “2.4.5+main.8f998cd”
 ```
 
-### \-cg, --config
+## \-cg, --config
 ```
 Change location of config folder/file
 ```
-### \-au, --auth
+## \-au, --auth
 ```
 Change location of auth file
 ```
-## Logging
+# Logging
 
 Arguments for output controls
 
-### \-l, --log
+## \-l, --log
 ```
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
 ```
@@ -33,7 +31,7 @@ set log file level
 ```
 Default: OFF
 ```
-### \-dc, --discord
+## \-dc, --discord
 ```
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
 ```
@@ -44,7 +42,7 @@ set discord log level
 Default: OFF
 ```
 
-### \-p, --output
+## \-p, --output
 
 ```
 Possible choices: PROMPT, STATS, LOW, NORMAL, DEBUG
@@ -56,23 +54,22 @@ set console output log level
 Default: NORMAL
 ```
 
-### scraper(#scraper "Permalink to this heading")
 
-General Arguments for scraper
+# General Arguments for scraper
 
-\-u, --username
+## \-u, --username
 
 select which username to process (name,name2) Set to ALL for all users
 
-\-eu, --excluded-username
+## \ -eu, --excluded-username
 
 select which usernames to exclude (name,name2) This has preference over –username
 
-\-d, --daemon
+## \ -d, --daemon
 
 run script in the background Set value to minimum minutes between script runs Overdue runs will run as soon as previous run finishes
 
-\-g, --original
+## \ -g, --original
 
 don’t trunicate long paths
 
@@ -82,47 +79,47 @@ Default: False
 
 What type of post to scrape
 
-\-e, --dupe
+## \ -e, --dupe
 
 Bypass the dupe check and redownload all files
 
 Default: False
 
-\-o, --posts
+## \ -o, --posts
 
 Download content from a model
 
 Default: \[\]
 
-\-c, --letter-count
+## \ -c, --letter-count
 
 intrepret config ‘textlength’ as max length by letter
 
 Default: False
 
-\-a, --action
+## \ -a, --action
 
 Possible choices: like, unlike
 
 perform like or unlike action on each post
 
-\-sk, --skip-timed
+## \ -sk, --skip-timed
 
 skip promotional or tempory post
 
-\-ft, --filter
+## \ -ft, --filter
 
 Filter post by provide regex Note if you include any uppercase characters the search will be case-sensitive
 
 Default: “.\*”
 
-\-sp, --scrape-paid
+## \ -sp, --scrape-paid
 
 scrape the entire paid page for content. This can take a very long time
 
 Default: False
 
-\-nc, --no-cache
+## \ -nc, --no-cache
 
 disable cache
 
@@ -132,29 +129,29 @@ Default: False
 
 Filters out usernames based on selected parameters
 
-\-at, --account-type
+## \ -at, --account-type
 
 Possible choices: paid, free
 
 Filter Free or paid accounts paid and free correspond to your original price, and not the renewal price
 
-\-rw, --renewal
+## \ -rw, --renewal
 
 Possible choices: active, disabled
 
 Filter by whether renewal is on or off for account
 
-\-ss, --sub-status
+## \ -ss, --sub-status
 
 Possible choices: active, expired
 
 Filter by whether or not your subscription has expired or not
 
-\-be, --before
+## \ -be, --before
 
 Process post at or before the given date general synax is Month/Day/Year Works for like,unlike, and downloading posts
 
-\-af, --after
+## \ -af, --after
 
 Process post at or after the given date Month/Day/Year nWorks for like,unlike, and downloading posts
 
@@ -162,7 +159,7 @@ Process post at or after the given date Month/Day/Year nWorks for like,unlike, a
 
 Options on how to sort list
 
-\-st, --sort
+## \ -st, --sort
 
 Possible choices: Name, Subscribed, Expiring, Price
 
@@ -170,7 +167,7 @@ What to sort the model list by
 
 Default: Name
 
-\-ds, --desc
+## \ -ds, --desc
 
 Sort the model list in descending order
 
@@ -180,7 +177,7 @@ Default: False
 
 Advanced Args
 
-\-uf, --users-first
+## \ -uf, --users-first
 
 Scrape all users first rather then one at a time. This only effects downloading posts
 
@@ -197,15 +194,15 @@ OF\-Scraper post\_check \[\-h\] \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[\
 
 ##### Named Arguments(#named-arguments "Permalink to this heading")
 
-\-u, --url
+## \ -u, --url
 
 Check if media is in library via url
 
-\-f, --file
+## \ -f, --file
 
 Check if media is in library via file
 
-\-fo, --force
+## \ -fo, --force
 
 force retrival of new posts info from API
 
@@ -215,7 +212,7 @@ Default: False
 
 General Args
 
-\-v, --version
+## \ -v, --version
 
 show program’s version number and exit
 
@@ -225,7 +222,7 @@ Default: “2.4.5+main.8f998cd”
 
 Arguments for output controls
 
-\-l, --log
+## \ -l, --log
 
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
 
@@ -233,7 +230,7 @@ set log file level
 
 Default: OFF
 
-\-dc, --discord
+## \ -dc, --discord
 
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
 
@@ -241,7 +238,7 @@ set discord log level
 
 Default: OFF
 
-\-p, --output
+## \ -p, --output
 
 Possible choices: PROMPT, STATS, LOW, NORMAL, DEBUG
 
@@ -249,11 +246,11 @@ set console output log level
 
 Default: NORMAL
 
-\-cg, --config
+## \ -cg, --config
 
 Change location of config folder/file
 
-\-au, --auth
+## \ -au, --auth
 
 Change location of auth file
 
@@ -267,21 +264,21 @@ OF\-Scraper msg\_check \[\-h\] \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[\-
 
 ##### Named Arguments(#named-arguments_repeat1 "Permalink to this heading")
 
-\-fo, --force
+## \ -fo, --force
 
 force retrival of new posts info from API
 
 Default: False
 
-\-f, --file
+## \ -f, --file
 
 Check if media is in library via file
 
-\-u, --url
+## \ -u, --url
 
 link to conversation
 
-\-un, --username
+## \ -un, --username
 
 link to conversation
 
@@ -289,7 +286,7 @@ link to conversation
 
 General Args
 
-\-v, --version
+## \ -v, --version
 
 show program’s version number and exit
 
@@ -299,7 +296,7 @@ Default: “2.4.5+main.8f998cd”
 
 Arguments for output controls
 
-\-l, --log
+## \ -l, --log
 
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
 
@@ -307,7 +304,7 @@ set log file level
 
 Default: OFF
 
-\-dc, --discord
+## \ -dc, --discord
 
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
 
@@ -315,7 +312,7 @@ set discord log level
 
 Default: OFF
 
-\-p, --output
+## \ -p, --output
 
 Possible choices: PROMPT, STATS, LOW, NORMAL, DEBUG
 
@@ -323,11 +320,11 @@ set console output log level
 
 Default: NORMAL
 
-\-cg, --config
+## \ -cg, --config
 
 Change location of config folder/file
 
-\-au, --auth
+## \ -au, --auth
 
 Change location of auth file
 
@@ -340,17 +337,17 @@ OF\-Scraper paid\_check \[\-h\] \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[\
 
 ##### Named Arguments(#named-arguments_repeat2 "Permalink to this heading")
 
-\-fo, --force
+## \ -fo, --force
 
 force retrival of new posts info from API
 
 Default: False
 
-\-f, --file
+## \ -f, --file
 
 Check if media is in library via file
 
-\-us, --username
+## \ -us, --username
 
 link to conversation
 
@@ -358,7 +355,7 @@ link to conversation
 
 General Args
 
-\-v, --version
+## \ -v, --version
 
 show program’s version number and exit
 
@@ -368,7 +365,7 @@ Default: “2.4.5+main.8f998cd”
 
 Arguments for output controls
 
-\-l, --log
+## \ -l, --log
 
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
 
@@ -376,7 +373,7 @@ set log file level
 
 Default: OFF
 
-\-dc, --discord
+## \ -dc, --discord
 
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
 
@@ -384,7 +381,7 @@ set discord log level
 
 Default: OFF
 
-\-p, --output
+## \ -p, --output
 
 Possible choices: PROMPT, STATS, LOW, NORMAL, DEBUG
 
@@ -392,11 +389,11 @@ set console output log level
 
 Default: NORMAL
 
-\-cg, --config
+## \ -cg, --config
 
 Change location of config folder/file
 
-\-au, --auth
+## \ -au, --auth
 
 Change location of auth file
 
@@ -409,17 +406,17 @@ OF\-Scraper story\_check \[\-h\] \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[
 
 ##### Named Arguments(#named-arguments_repeat3 "Permalink to this heading")
 
-\-fo, --force
+## \ -fo, --force
 
 force retrival of new posts info from API
 
 Default: False
 
-\-f, --file
+## \ -f, --file
 
 Check if media is in library via file
 
-\-us, --username
+## \ -us, --username
 
 link to conversation
 
@@ -427,7 +424,7 @@ link to conversation
 
 General Args
 
-\-v, --version
+## \ -v, --version
 
 show program’s version number and exit
 
@@ -437,7 +434,7 @@ Default: “2.4.5+main.8f998cd”
 
 Arguments for output controls
 
-\-l, --log
+## \ -l, --log
 
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
 
@@ -445,7 +442,7 @@ set log file level
 
 Default: OFF
 
-\-dc, --discord
+## \ -dc, --discord
 
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
 
@@ -453,7 +450,7 @@ set discord log level
 
 Default: OFF
 
-\-p, --output
+## \ -p, --output
 
 Possible choices: PROMPT, STATS, LOW, NORMAL, DEBUG
 
@@ -461,11 +458,11 @@ set console output log level
 
 Default: NORMAL
 
-\-cg, --config
+## \ -cg, --config
 
 Change location of config folder/file
 
-\-au, --auth
+## \ -au, --auth
 
 Change location of auth file
 
@@ -478,11 +475,11 @@ OF\-Scraper manual \[\-h\] \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[\-dc {
 
 ##### Named Arguments(#named-arguments_repeat4 "Permalink to this heading")
 
-\-f, --file
+## \ -f, --file
 
 Pass links/IDs to download via file
 
-\-us, --url
+## \ -us, --url
 
 pass links to download via url
 
@@ -490,7 +487,7 @@ pass links to download via url
 
 General Args
 
-\-v, --version
+## \ -v, --version
 
 show program’s version number and exit
 
@@ -500,7 +497,7 @@ Default: “2.4.5+main.8f998cd”
 
 Arguments for output controls
 
-\-l, --log
+## \ -l, --log
 
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
 
@@ -508,7 +505,7 @@ set log file level
 
 Default: OFF
 
-\-dc, --discord
+## \ -dc, --discord
 
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
 
@@ -516,7 +513,7 @@ set discord log level
 
 Default: OFF
 
-\-p, --output
+## \ -p, --output
 
 Possible choices: PROMPT, STATS, LOW, NORMAL, DEBUG
 
@@ -524,11 +521,11 @@ set console output log level
 
 Default: NORMAL
 
-\-cg, --config
+## \ -cg, --config
 
 Change location of config folder/file
 
-\-au, --auth
+## \ -au, --auth
 
 Change location of auth file
 
