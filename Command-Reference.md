@@ -369,4 +369,16 @@ force retrieval of new posts info from API
 Default: False
 ```
 
+# Manual
+
+Manually download content via url or postid
+
+## -f, --file
+```
+File with line seperatated list of links/postid to download
+```
+-u, --url
+```
+pass links to download via url
+```
 
