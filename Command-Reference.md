@@ -188,7 +188,7 @@ Process post at or after the given date
 Month/Day/Year nWorks for like,unlike, and downloading posts
 ```
 
-# sort(#sort "Permalink to this heading")
+# sort
 
 Options on how to sort list
 
@@ -209,7 +209,7 @@ Sort the model list in descending order
 ```
 Default: False
 ```
-### Advanced(#advanced "Permalink to this heading")
+# Advanced
 
 Advanced Args
 
