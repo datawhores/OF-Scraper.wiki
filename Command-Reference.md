@@ -175,7 +175,8 @@ Filter by whether or not your subscription has expired or not
 https://github.com/datawhores/OF-Scraper/wiki/Batch-Scraping-and-Bot-Actions#filter-post-by-date
 
 ```
-Process post at or before the given date general synax is Month/Day/Year Works for like,unlike, and downloading posts
+Process post at or before the given date general synax is 
+Month/Day/Year Works for like,unlike, and downloading posts
 ```
 
 ## \ -af, --after
@@ -183,7 +184,8 @@ Process post at or before the given date general synax is Month/Day/Year Works f
 https://github.com/datawhores/OF-Scraper/wiki/Batch-Scraping-and-Bot-Actions#filter-post-by-date
 
 ```
-Process post at or after the given date Month/Day/Year nWorks for like,unlike, and downloading posts
+Process post at or after the given date 
+Month/Day/Year nWorks for like,unlike, and downloading posts
 ```
 
 # sort(#sort "Permalink to this heading")
