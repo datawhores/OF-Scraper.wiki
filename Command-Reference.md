@@ -9,7 +9,7 @@
 
 # Overview
 
-These page is based on the ofscraper -h arg output
+These page is based on the ofscraper -h output
 
 
 # Global Args
