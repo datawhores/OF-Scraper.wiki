@@ -9,10 +9,10 @@
   * [Example filter by all content with the text dog](#example-filter-by-all-content-with-the-text-dog)
   * [Additional info about text filter](#additional-info-about-text-filter)
 - [Args](#args)
-  * [post_check mode](#post-check-mode)
-  * [msg_check mode](#msg-check-mode)
-  * [paid_check mode](#paid-check-mode)
-  * [story_check mode](#story-check-mode)
+  * [post check mode](#post-check-mode)
+  * [msg check mode](#msg-check-mode)
+  * [paid check mode](#paid-check-mode)
+  * [story check mode](#story-check-mode)
   * [Getting latest content](#getting-latest-content)
 
 
