@@ -228,6 +228,9 @@ Default: False
 
 Display a generated table of data with information about models post(s)
 Cache lasts for 24 hours
+
+Multiple urls can be passed via commandline or file
+
 ## \ -u, --url
 
 ```
@@ -250,10 +253,37 @@ Default: False
 
 Display a generated table of data with information about models messages(s)
 Cache lasts for 24 hours
+
+Multiple urls can be passed via commandline or file
+
 ## \ -u, --url
 
 ```
 Scan messages via url
+```
+## \ -f, --file
+```
+Scan messages via file
+```
+## \ -fo, --force
+```
+force retrival of new posts info from API
+```
+```
+Default: False
+```
+
+# paid\_check
+
+Display a generated table of data with information about content 
+purchased from model
+
+Multiple usernames can be passed via commandline or file
+Cache lasts for 24 hours
+## \ -u, --username
+
+```
+Scan messages via username
 ```
 ## \ -f, --file
 ```
