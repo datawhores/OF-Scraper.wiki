@@ -6,6 +6,7 @@
 - [Msg Check subcommand](#msg_check)
 - [Paid Check subcommand](#paid_check)
 - [Story Check subcommand](#story_check)
+- [Manual subcommand](#manual)
 
 # Overview
 
