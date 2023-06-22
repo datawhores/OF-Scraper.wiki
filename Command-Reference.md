@@ -244,7 +244,7 @@ Scan posts via file
 ```
 ## \ -fo, --force
 ```
-force retrieval of new posts info from API
+force retrieval of new posts info from API\nWith line separated URL(s)
 ```
 ```
 Default: False
@@ -271,7 +271,7 @@ Scan messages via file
 ```
 ## \ -fo, --force
 ```
-force retrieval of new messages info from API
+force retrieval of new messages info from API\nWith line separated URL(s)
 ```
 ```
 Default: False
@@ -296,7 +296,7 @@ Scan purchases via file
 ```
 ## \ -fo, --force
 ```
-force retrieval of new posts info from API
+force retrieval of new posts info from API\nWith line separated usernames(s)
 ```
 ```
 Default: False
@@ -321,7 +321,7 @@ Scan stories/highlights via file
 ```
 ## \ -fo, --force
 ```
-force retrieval of new posts info from API
+force retrieval of new posts info from API\nWith line separated usernames(s)
 ```
 ```
 Default: False
