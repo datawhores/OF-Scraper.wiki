@@ -1,11 +1,11 @@
 # Table-of-contents
-- [overview](#overview)
+- [Overview](#overview)
 - [Global Args](#global-args)
 - [Main Program](#main-program)
-- [post_check subcommand](#post_check)
-- [msg_check subcommand](#msg_check)
-- [paid_check subcommand](#paid_check)
-- [story_check subcommand](#story_check)
+- [Post Check subcommand](#post_check)
+- [Msg Check subcommand](#msg_check)
+- [Paid Check subcommand](#paid_check)
+- [Story Check subcommand](#story_check)
 
 # Overview
 
