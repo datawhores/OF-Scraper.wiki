@@ -214,7 +214,7 @@ model
 
 **model number**
 ```
-model number
+11131313
 ```
 
 ## Message Check Mode
@@ -277,6 +277,19 @@ ofscraper paid_check --file file --username username
 
 ### File
 Should contain usernames line separated
+
+
+### Accepted username
+
+**model name**
+```
+model
+```
+
+**model number**
+```
+11131313
+```
 
 
 
