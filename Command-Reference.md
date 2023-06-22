@@ -1,10 +1,3 @@
-  Subcommand command — OF- Scraper 2.5 documentation       
-
-Subcommand command[¶](#subcommand-command "Permalink to this heading")
-======================================================================
-
-Welcome to OF- Scraper’s documentation![¶](#welcome-to-of-scraper-s-documentation "Permalink to this heading")
---------------------------------------------------------------------------------------------------------------
 
 usage: OF\-Scraper \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[\-dc {OFF,STATS,LOW,NORMAL,DEBUG}\]
                   \[\-p {PROMPT,STATS,LOW,NORMAL,DEBUG}\] \[\-cg CONFIG\] \[\-au AUTH\] \[\-h\] \[\-u USERNAME\]
@@ -13,51 +6,56 @@ usage: OF\-Scraper \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[\-dc {OFF,STAT
                   \[\-st {Name,Subscribed,Expiring,Price}\] \[\-ds\] \[\-uf\]
                   {post\_check,msg\_check,paid\_check,story\_check,manual} ...
 
-### Positional Arguments[¶](#positional-arguments "Permalink to this heading")
 
-command
 
-Possible choices: post\_check, msg\_check, paid\_check, story\_check, manual
 
-commands
+# General
 
-### General[¶](#general "Permalink to this heading")
+## General Args
 
-General Args
-
-\-v, --version
-
+### \-v, --version
+```
 show program’s version number and exit
-
+```
+```
 Default: “2.4.5+main.8f998cd”
-
-### Logging[¶](#logging "Permalink to this heading")
+```
+## Logging
 
 Arguments for output controls
 
-\-l, --log
-
+### \-l, --log
+```
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
-
+```
+```
 set log file level
-
+```
+```
 Default: OFF
-
-\-dc, --discord
-
+```
+### \-dc, --discord
+```
 Possible choices: OFF, STATS, LOW, NORMAL, DEBUG
-
+```
+```
 set discord log level
-
+```
+```
 Default: OFF
-
-\-p, --output
-
+```
+```
+### \-p, --output
+```
+```
 Possible choices: PROMPT, STATS, LOW, NORMAL, DEBUG
-
+```
+```
 set console output log level
-
+```
+```
 Default: NORMAL
+```
 
 \-cg, --config
 
@@ -67,7 +65,7 @@ Change location of config folder/file
 
 Change location of auth file
 
-### scraper[¶](#scraper "Permalink to this heading")
+### scraper(#scraper "Permalink to this heading")
 
 General Arguments for scraper
 
@@ -89,7 +87,7 @@ don’t trunicate long paths
 
 Default: False
 
-### Post[¶](#post "Permalink to this heading")
+### Post(#post "Permalink to this heading")
 
 What type of post to scrape
 
@@ -139,7 +137,7 @@ disable cache
 
 Default: False
 
-### filters[¶](#filters "Permalink to this heading")
+### filters(#filters "Permalink to this heading")
 
 Filters out usernames based on selected parameters
 
@@ -169,7 +167,7 @@ Process post at or before the given date general synax is Month/Day/Year Works f
 
 Process post at or after the given date Month/Day/Year nWorks for like,unlike, and downloading posts
 
-### sort[¶](#sort "Permalink to this heading")
+### sort(#sort "Permalink to this heading")
 
 Options on how to sort list
 
@@ -187,7 +185,7 @@ Sort the model list in descending order
 
 Default: False
 
-### Advanced[¶](#advanced "Permalink to this heading")
+### Advanced(#advanced "Permalink to this heading")
 
 Advanced Args
 
@@ -197,16 +195,16 @@ Scrape all users first rather then one at a time. This only effects downloading 
 
 Default: False
 
-### Sub-commands[¶](#Sub-commands "Permalink to this heading")
+### Sub-commands(#Sub-commands "Permalink to this heading")
 
-#### post\_check[¶](#post_check "Permalink to this heading")
+#### post\_check(#post_check "Permalink to this heading")
 
 Check if data from a post Cache lasts for 24 hours
 
 OF\-Scraper post\_check \[\-h\] \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[\-dc {OFF,STATS,LOW,NORMAL,DEBUG}\]
                       \[\-p {PROMPT,STATS,LOW,NORMAL,DEBUG}\] \[\-cg CONFIG\] \[\-au AUTH\] \[\-u URL\] \[\-f FILE\] \[\-fo\]
 
-##### Named Arguments[¶](#named-arguments "Permalink to this heading")
+##### Named Arguments(#named-arguments "Permalink to this heading")
 
 \-u, --url
 
@@ -222,7 +220,7 @@ force retrival of new posts info from API
 
 Default: False
 
-##### General[¶](#general_repeat1 "Permalink to this heading")
+##### General(#general_repeat1 "Permalink to this heading")
 
 General Args
 
@@ -232,7 +230,7 @@ show program’s version number and exit
 
 Default: “2.4.5+main.8f998cd”
 
-##### Logging[¶](#logging_repeat1 "Permalink to this heading")
+##### Logging(#logging_repeat1 "Permalink to this heading")
 
 Arguments for output controls
 
@@ -268,7 +266,7 @@ Change location of config folder/file
 
 Change location of auth file
 
-#### msg\_check[¶](#msg_check "Permalink to this heading")
+#### msg\_check(#msg_check "Permalink to this heading")
 
 Parse a user’s messages and view status of missing media Cache lasts for 24 hours
 
@@ -276,7 +274,7 @@ OF\-Scraper msg\_check \[\-h\] \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[\-
                      \[\-p {PROMPT,STATS,LOW,NORMAL,DEBUG}\] \[\-cg CONFIG\] \[\-au AUTH\] \[\-fo\] \[\-f FILE\] \[\-u URL\]
                      \[\-un USERNAME\]
 
-##### Named Arguments[¶](#named-arguments_repeat1 "Permalink to this heading")
+##### Named Arguments(#named-arguments_repeat1 "Permalink to this heading")
 
 \-fo, --force
 
@@ -296,7 +294,7 @@ link to conversation
 
 link to conversation
 
-##### General[¶](#general_repeat2 "Permalink to this heading")
+##### General(#general_repeat2 "Permalink to this heading")
 
 General Args
 
@@ -306,7 +304,7 @@ show program’s version number and exit
 
 Default: “2.4.5+main.8f998cd”
 
-##### Logging[¶](#logging_repeat2 "Permalink to this heading")
+##### Logging(#logging_repeat2 "Permalink to this heading")
 
 Arguments for output controls
 
@@ -342,14 +340,14 @@ Change location of config folder/file
 
 Change location of auth file
 
-#### paid\_check[¶](#paid_check "Permalink to this heading")
+#### paid\_check(#paid_check "Permalink to this heading")
 
 Parse Purchases sent from a user Cache last for 24 hours
 
 OF\-Scraper paid\_check \[\-h\] \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[\-dc {OFF,STATS,LOW,NORMAL,DEBUG}\]
                       \[\-p {PROMPT,STATS,LOW,NORMAL,DEBUG}\] \[\-cg CONFIG\] \[\-au AUTH\] \[\-fo\] \[\-f FILE\] \[\-us USERNAME\]
 
-##### Named Arguments[¶](#named-arguments_repeat2 "Permalink to this heading")
+##### Named Arguments(#named-arguments_repeat2 "Permalink to this heading")
 
 \-fo, --force
 
@@ -365,7 +363,7 @@ Check if media is in library via file
 
 link to conversation
 
-##### General[¶](#general_repeat3 "Permalink to this heading")
+##### General(#general_repeat3 "Permalink to this heading")
 
 General Args
 
@@ -375,7 +373,7 @@ show program’s version number and exit
 
 Default: “2.4.5+main.8f998cd”
 
-##### Logging[¶](#logging_repeat3 "Permalink to this heading")
+##### Logging(#logging_repeat3 "Permalink to this heading")
 
 Arguments for output controls
 
@@ -411,14 +409,14 @@ Change location of config folder/file
 
 Change location of auth file
 
-#### story\_check[¶](#story_check "Permalink to this heading")
+#### story\_check(#story_check "Permalink to this heading")
 
 Parse Stories/Highlights sent from a user Cache last for 24 hours
 
 OF\-Scraper story\_check \[\-h\] \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[\-dc {OFF,STATS,LOW,NORMAL,DEBUG}\]
                        \[\-p {PROMPT,STATS,LOW,NORMAL,DEBUG}\] \[\-cg CONFIG\] \[\-au AUTH\] \[\-fo\] \[\-f FILE\] \[\-us USERNAME\]
 
-##### Named Arguments[¶](#named-arguments_repeat3 "Permalink to this heading")
+##### Named Arguments(#named-arguments_repeat3 "Permalink to this heading")
 
 \-fo, --force
 
@@ -434,7 +432,7 @@ Check if media is in library via file
 
 link to conversation
 
-##### General[¶](#general_repeat4 "Permalink to this heading")
+##### General(#general_repeat4 "Permalink to this heading")
 
 General Args
 
@@ -444,7 +442,7 @@ show program’s version number and exit
 
 Default: “2.4.5+main.8f998cd”
 
-##### Logging[¶](#logging_repeat4 "Permalink to this heading")
+##### Logging(#logging_repeat4 "Permalink to this heading")
 
 Arguments for output controls
 
@@ -480,14 +478,14 @@ Change location of config folder/file
 
 Change location of auth file
 
-#### manual[¶](#manual "Permalink to this heading")
+#### manual(#manual "Permalink to this heading")
 
 Manually download content via url or ID
 
 OF\-Scraper manual \[\-h\] \[\-v\] \[\-l {OFF,STATS,LOW,NORMAL,DEBUG}\] \[\-dc {OFF,STATS,LOW,NORMAL,DEBUG}\]
                   \[\-p {PROMPT,STATS,LOW,NORMAL,DEBUG}\] \[\-cg CONFIG\] \[\-au AUTH\] \[\-f FILE\] \[\-us URL\]
 
-##### Named Arguments[¶](#named-arguments_repeat4 "Permalink to this heading")
+##### Named Arguments(#named-arguments_repeat4 "Permalink to this heading")
 
 \-f, --file
 
@@ -497,7 +495,7 @@ Pass links/IDs to download via file
 
 pass links to download via url
 
-##### General[¶](#general_repeat5 "Permalink to this heading")
+##### General(#general_repeat5 "Permalink to this heading")
 
 General Args
 
@@ -507,7 +505,7 @@ show program’s version number and exit
 
 Default: “2.4.5+main.8f998cd”
 
-##### Logging[¶](#logging_repeat5 "Permalink to this heading")
+##### Logging(#logging_repeat5 "Permalink to this heading")
 
 Arguments for output controls
 
