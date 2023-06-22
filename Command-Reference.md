@@ -5,7 +5,7 @@
 - [post_check](#post_check)
 - [msg_check](#msg_check)
 - [paid_check](#paid_check)
-- [paid_check](#paid_check-1)
+- [story_check](#story_check)
 # Global Args
 
 ## v, --version
