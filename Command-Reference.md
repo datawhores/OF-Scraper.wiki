@@ -252,7 +252,7 @@ Multiple URLs can be passed via command-line or file
 Cache lasts for 24 hours
 
 ```
-ofscraper  [global args] [post_check args]
+ofscraper post_check [global args] [post_check args]
 ```
 
 
@@ -285,7 +285,7 @@ Multiple URLs can be passed via command line or file
 Cache lasts for 24 hours
 
 ```
-ofscraper  [global args] [msg_check args]
+ofscraper msg_check [global args] [msg_check args]
 ```
 
 ##  -u, --url
@@ -317,7 +317,7 @@ Multiple usernames can be passed via command line or file
 Cache lasts for 24 hours
 
 ```
-ofscraper  [global args] [paid_check args]
+ofscraper paid_check [global args] [paid_check args]
 ```
 ##  -u, --username
 
@@ -348,7 +348,7 @@ Multiple usernames can be passed via command-line or file
 Cache lasts for 24 hours
 
 ```
-ofscraper  [global args] [story_check args]
+ofscraper story_check  [global args] [story_check args]
 ```
 
 ##  -u, --username
@@ -358,7 +358,8 @@ Scan stories/highlights via username
 ```
 ##  -f, --file
 ```
-Scan stories/highlights via filenWith line separated username(s)
+Scan stories/highlights via file
+With line separated username(s)
 ```
 ##  -fo, --force
 ```
