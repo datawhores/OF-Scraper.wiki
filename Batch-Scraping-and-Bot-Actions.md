@@ -11,6 +11,7 @@
   * [By post type](#by-post-type)
   * [Options](#options)
   * [Bypass dupe check](#bypass-dupe-check)
+  * [Bypass all prompts](#bypass-all-prompts)
   * [Filter Post by Date](#filter-post-by-date)
   * [Filtering Timed Post](#filtering-timed-post)
   * [Filtering by text content](#filtering-by-text-content)
