@@ -1,4 +1,10 @@
-# ainFancytool command
+# Subcommand command
+
+<!-- OF- Scraper documentation master file, created by
+sphinx-quickstart on Thu Jun 22 09:22:03 2023.
+You can adapt this file completely to your liking, but it should at least
+contain the root `toctree` directive. -->
+## Welcome to OF- Scraper’s documentation!
 
 ```default
 usage: OF-Scraper [-v] [-l {OFF,STATS,LOW,NORMAL,DEBUG}] [-dc {OFF,STATS,LOW,NORMAL,DEBUG}]
@@ -9,39 +15,39 @@ usage: OF-Scraper [-v] [-l {OFF,STATS,LOW,NORMAL,DEBUG}] [-dc {OFF,STATS,LOW,NOR
                   {post_check,msg_check,paid_check,story_check,manual} ...
 ```
 
-## Positional Arguments
+### Positional Arguments
 
-## General
+### General
 
 General Args
 
-## Logging
+### Logging
 
 Arguments for output controls
 
-## scraper
+### scraper
 
 General Arguments for scraper
 
-## Post
+### Post
 
 What type of post to scrape
 
-## filters
+### filters
 
 Filters out usernames based on selected parameters
 
-## sort
+### sort
 
 Options on how to sort list
 
-## Advanced
+### Advanced
 
 Advanced Args
 
-## Sub-commands
+### Sub-commands
 
-### post_check
+#### post_check
 
 Check if data from a post
 Cache lasts for 24 hours
@@ -51,17 +57,17 @@ OF-Scraper post_check [-h] [-v] [-l {OFF,STATS,LOW,NORMAL,DEBUG}] [-dc {OFF,STAT
                       [-p {PROMPT,STATS,LOW,NORMAL,DEBUG}] [-cg CONFIG] [-au AUTH] [-u URL] [-f FILE] [-fo]
 ```
 
-#### Named Arguments
+##### Named Arguments
 
-#### General
+##### General
 
 General Args
 
-#### Logging
+##### Logging
 
 Arguments for output controls
 
-### msg_check
+#### msg_check
 
 Parse a user’s messages and view status of missing media
 Cache lasts for 24 hours
@@ -72,17 +78,17 @@ OF-Scraper msg_check [-h] [-v] [-l {OFF,STATS,LOW,NORMAL,DEBUG}] [-dc {OFF,STATS
                      [-un USERNAME]
 ```
 
-#### Named Arguments
+##### Named Arguments
 
-#### General
+##### General
 
 General Args
 
-#### Logging
+##### Logging
 
 Arguments for output controls
 
-### paid_check
+#### paid_check
 
 Parse Purchases sent from a user
 Cache last for 24 hours
@@ -92,17 +98,17 @@ OF-Scraper paid_check [-h] [-v] [-l {OFF,STATS,LOW,NORMAL,DEBUG}] [-dc {OFF,STAT
                       [-p {PROMPT,STATS,LOW,NORMAL,DEBUG}] [-cg CONFIG] [-au AUTH] [-fo] [-f FILE] [-us USERNAME]
 ```
 
-#### Named Arguments
+##### Named Arguments
 
-#### General
+##### General
 
 General Args
 
-#### Logging
+##### Logging
 
 Arguments for output controls
 
-### story_check
+#### story_check
 
 Parse Stories/Highlights sent from a user
 Cache last for 24 hours
@@ -112,17 +118,17 @@ OF-Scraper story_check [-h] [-v] [-l {OFF,STATS,LOW,NORMAL,DEBUG}] [-dc {OFF,STA
                        [-p {PROMPT,STATS,LOW,NORMAL,DEBUG}] [-cg CONFIG] [-au AUTH] [-fo] [-f FILE] [-us USERNAME]
 ```
 
-#### Named Arguments
+##### Named Arguments
 
-#### General
+##### General
 
 General Args
 
-#### Logging
+##### Logging
 
 Arguments for output controls
 
-### manual
+#### manual
 
 Manually download content via url or ID
 
@@ -131,12 +137,12 @@ OF-Scraper manual [-h] [-v] [-l {OFF,STATS,LOW,NORMAL,DEBUG}] [-dc {OFF,STATS,LO
                   [-p {PROMPT,STATS,LOW,NORMAL,DEBUG}] [-cg CONFIG] [-au AUTH] [-f FILE] [-us URL]
 ```
 
-#### Named Arguments
+##### Named Arguments
 
-#### General
+##### General
 
 General Args
 
-#### Logging
+##### Logging
 
 Arguments for output controls
