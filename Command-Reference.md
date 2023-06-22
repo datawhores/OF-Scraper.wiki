@@ -68,7 +68,8 @@ select which usernames to exclude (name,name2) This has preference over –usern
 ```
 ## \ -d, --daemon
 ```
-run script in the background Set value to minimum minutes between script runs Overdue runs will run as soon as previous run finishes
+run script in the background Set value to minimum minutes between script runs 
+Overdue runs will run as soon as previous run finishes
 ```
 ## \ -g, --original
 ```
