@@ -57,7 +57,7 @@ Default: NORMAL
 ```
 
 
-# General Arguments for scraper
+## General Arguments for scraper
 ```
 ### \-u, --username
 ```
