@@ -1,6 +1,7 @@
-# General
+# Program
 
-## General Args
+## Program Args
+These commands will also work with the content_check subarguments
 
 ### \-v, --version
 ```
@@ -8,6 +9,15 @@ show program’s version number and exit
 ```
 ```
 Default: “2.4.5+main.8f998cd”
+```
+
+### \-cg, --config
+```
+Change location of config folder/file
+```
+### \-au, --auth
+```
+Change location of auth file
 ```
 ## Logging
 
@@ -33,9 +43,9 @@ set discord log level
 ```
 Default: OFF
 ```
-```
+
 ### \-p, --output
-```
+
 ```
 Possible choices: PROMPT, STATS, LOW, NORMAL, DEBUG
 ```
@@ -45,14 +55,6 @@ set console output log level
 ```
 Default: NORMAL
 ```
-
-\-cg, --config
-
-Change location of config folder/file
-
-\-au, --auth
-
-Change location of auth file
 
 ### scraper(#scraper "Permalink to this heading")
 
