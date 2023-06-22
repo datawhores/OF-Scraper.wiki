@@ -274,11 +274,19 @@ The command here will download all wall posts for selected model, and also like 
  ofscraper --posts all --action like
 ```
 
+# bypass all prompts
+You need to pick at least one scraping method
+and username to bypass all prompts
+```
+ ofscraper --posts all --username ALL
+```
+
 # Running command in the background
 You need to pick at least one scraping method for daemon mode to work
 ```
  ofscraper --daemon 10 --posts all
 ```
+
 
 The script will run at minimum every 10 minutes.
 If it takes longer then 10 minutes to finish. Then the next run will start as soon as the last run finishes
