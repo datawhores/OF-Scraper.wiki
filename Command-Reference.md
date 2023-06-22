@@ -66,9 +66,9 @@ Default: NORMAL
 
 
 ## General Arguments for scraper
-```
+
 ### u, --username
-```
+
 ```
 select which username to process (name,name2) Set to ALL for all users
 ```
