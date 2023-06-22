@@ -264,7 +264,7 @@ ofscraper paid_check --username username,username
 ```
 
 ```
-ofscraper paid_check --url username --url username
+ofscraper paid_check --username username --username username
 ```
 
 ```
@@ -297,7 +297,7 @@ ofscraper story_check --username username,username
 ``
 
 ``
-ofscraper story_check --url username --url username
+ofscraper story_check --username username --username username
 ``
 
 ``
