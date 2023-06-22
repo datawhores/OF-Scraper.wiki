@@ -9,9 +9,9 @@
   * [Example filter by all content with the text dog](#example-filter-by-all-content-with-the-text-dog)
   * [Additional info about text filter](#additional-info-about-text-filter)
 - [Args](#args)
-  * [post_check Mode](#post-check-mode)
-  * [msg_check mode](#msg_check-mode)
-  * [paid_check mode](#paid_check-mode)
+  * [post_check mode](#post-check-mode)
+  * [msg_check mode](#msg-check-mode)
+  * [paid_check mode](#paid-check-mode)
   * [story_check mode](#story-check-mode)
   * [Getting latest content](#getting-latest-content)
 
@@ -212,7 +212,7 @@ https://onlyfans.com/model
 model
 ```
 
-## Msg_check mode
+## Msg Check Mode
 To not repeat message check mode is the same as post_check the only difference is the type of posts accepted
 
 Since there is no way to link to a specific post if cache is expired then all messages must be scrape
@@ -243,7 +243,7 @@ model
 
 
 
-## paid_check mode
+## Paid Check Mode
 
 Scrapes paid content via username
 
