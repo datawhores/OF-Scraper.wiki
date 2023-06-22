@@ -228,10 +228,10 @@ Default: False
 
 Display a generated table of data with information about models post(s)Multiple urls can be passed via commandline or file
 
+Multiple urls can be passed via commandline or file
 
 Cache lasts for 24 hours
 
-Multiple urls can be passed via commandline or file
 
 ## \ -u, --url
 
@@ -255,9 +255,10 @@ Default: False
 
 Display a generated table of data with information about models messages(s)
 
+Multiple urls can be passed via commandline or file
+
 Cache lasts for 24 hours
 
-Multiple urls can be passed via commandline or file
 
 ## \ -u, --url
 
