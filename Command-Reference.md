@@ -2,10 +2,10 @@
 
 - [Global Args](#global-args)
 - [Main Program](#main-program)
-- [post_check](#post_check)
-- [msg_check](#msg_check)
-- [paid_check](#paid_check)
-- [story_check](#story_check)
+- [post_check subcommand](#post_check)
+- [msg_check subcommand](#msg_check)
+- [paid_check subcommand](#paid_check)
+- [story_check subcommand](#story_check)
 # Global Args
 
 ## v, --version
